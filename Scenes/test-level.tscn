@@ -1,0 +1,17 @@
+[gd_scene format=3 uid="uid://bnsdyerx1mg2u"]
+
+[ext_resource type="PackedScene" uid="uid://d3blwew6fpb5b" path="res://Scenes/platform.tscn" id="1_u22sm"]
+[ext_resource type="PackedScene" uid="uid://cl3whq0m3i1ge" path="res://Scenes/player.tscn" id="2_11oia"]
+
+[node name="Node2D" type="Node2D" unique_id=927911036]
+
+[node name="platform" parent="." unique_id=211078141 instance=ExtResource("1_u22sm")]
+position = Vector2(181, 137)
+scale = Vector2(4.7121716, 2.6406705)
+
+[node name="platform2" parent="." unique_id=1775967015 instance=ExtResource("1_u22sm")]
+position = Vector2(494, 138)
+scale = Vector2(5.1455846, 2.4371247)
+
+[node name="Cat" parent="." unique_id=1941018755 instance=ExtResource("2_11oia")]
+position = Vector2(105, 81)
