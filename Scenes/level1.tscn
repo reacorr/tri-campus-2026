@@ -2,7 +2,9 @@
 
 [ext_resource type="Texture2D" uid="uid://fq0uw20roa65" path="res://Assets/skybackground.png" id="1_c5erv"]
 [ext_resource type="PackedScene" uid="uid://cl3whq0m3i1ge" path="res://Scenes/player.tscn" id="2_lyd6k"]
+[ext_resource type="Script" uid="uid://cd1jlcoeh1vel" path="res://Scenes/can_opener_part.gd" id="3_didp7"]
 [ext_resource type="PackedScene" uid="uid://d3blwew6fpb5b" path="res://Scenes/platform.tscn" id="3_y4dr7"]
+[ext_resource type="Texture2D" uid="uid://10yfpyq70jgm" path="res://Assets/can_parts.png" id="4_lyd6k"]
 
 [node name="Level1" type="Node2D" unique_id=1206192144]
 
@@ -14,9 +16,30 @@ offset_right = 485.0
 offset_bottom = 341.0
 texture = ExtResource("1_c5erv")
 
-[node name="Cat" parent="." unique_id=1941018755 instance=ExtResource("2_lyd6k")]
-position = Vector2(-92, 19)
-
 [node name="StaticBody2D" parent="." unique_id=1775967015 instance=ExtResource("3_y4dr7")]
-position = Vector2(-94, 186)
-scale = Vector2(4, 4)
+position = Vector2(-523, 281)
+scale = Vector2(2, 2)
+
+[node name="StaticBody2D2" parent="." unique_id=1759167603 instance=ExtResource("3_y4dr7")]
+position = Vector2(-375, 202)
+scale = Vector2(2, 2)
+
+[node name="StaticBody2D3" parent="." unique_id=1570536758 instance=ExtResource("3_y4dr7")]
+position = Vector2(-232, 120)
+scale = Vector2(2, 2)
+
+[node name="CanOpenerPart" type="CharacterBody2D" parent="." unique_id=1107674866]
+position = Vector2(-226, 56)
+script = ExtResource("3_didp7")
+
+[node name="Sprite2D" type="Sprite2D" parent="CanOpenerPart" unique_id=2071063769]
+texture_filter = 1
+texture = ExtResource("4_lyd6k")
+hframes = 5
+frame = 1
+
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="CanOpenerPart" unique_id=560222571]
+polygon = PackedVector2Array(-1, -1, 7, -8, 6, -13, 7, -21, 13, -23, 17, -23, 30, -10, 8, 12, 7, 17, 3, 18, -2, 18, -6, 21, -16, 31, -21, 32, -28, 31, -30, 24, -28, 18, -21, 13)
+
+[node name="Cat" parent="." unique_id=1941018755 instance=ExtResource("2_lyd6k")]
+position = Vector2(-536, 214)
