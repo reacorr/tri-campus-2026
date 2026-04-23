@@ -1,0 +1,22 @@
+[gd_scene format=3 uid="uid://b02q6pt8uwknd"]
+
+[ext_resource type="Texture2D" uid="uid://fq0uw20roa65" path="res://Assets/skybackground.png" id="1_c5erv"]
+[ext_resource type="PackedScene" uid="uid://cl3whq0m3i1ge" path="res://Scenes/player.tscn" id="2_lyd6k"]
+[ext_resource type="PackedScene" uid="uid://d3blwew6fpb5b" path="res://Scenes/platform.tscn" id="3_y4dr7"]
+
+[node name="Level1" type="Node2D" unique_id=1206192144]
+
+[node name="background" type="TextureRect" parent="." unique_id=1223909139]
+texture_filter = 1
+offset_left = -667.0
+offset_top = -307.0
+offset_right = 485.0
+offset_bottom = 341.0
+texture = ExtResource("1_c5erv")
+
+[node name="Cat" parent="." unique_id=1941018755 instance=ExtResource("2_lyd6k")]
+position = Vector2(-92, 19)
+
+[node name="StaticBody2D" parent="." unique_id=1775967015 instance=ExtResource("3_y4dr7")]
+position = Vector2(-94, 186)
+scale = Vector2(4, 4)
