@@ -5,6 +5,7 @@
 [ext_resource type="Script" uid="uid://igyqnrnvfqpn" path="res://Scripts/title_screen.gd" id="1_qm42h"]
 [ext_resource type="Texture2D" uid="uid://cfvn07plut6ei" path="res://Assets/Hover Start Button.png" id="2_3lmtr"]
 [ext_resource type="Texture2D" uid="uid://dl1phbpw6vcbs" path="res://Assets/Pressed Start Button.png" id="2_gp2ta"]
+[ext_resource type="Script" uid="uid://c3esppsx3ac5i" path="res://Scripts/start_button.gd" id="6_wdlcg"]
 
 [sub_resource type="StyleBoxTexture" id="StyleBoxTexture_qm42h"]
 texture = ExtResource("1_os1p7")
@@ -29,13 +30,16 @@ theme_override_styles/panel = SubResource("StyleBoxTexture_qm42h")
 
 [node name="Start Button" type="TextureButton" parent="." unique_id=2106377535]
 layout_mode = 1
-offset_left = 594.0
-offset_top = 293.0
-offset_right = 1049.0
-offset_bottom = 485.0
+offset_left = 488.0
+offset_top = 232.0
+offset_right = 943.0
+offset_bottom = 424.0
 scale = Vector2(0.5, 0.5)
+pivot_offset = Vector2(227.5, 96)
 texture_normal = ExtResource("1_bc6in")
 texture_pressed = ExtResource("2_gp2ta")
 texture_hover = ExtResource("2_3lmtr")
+script = ExtResource("6_wdlcg")
 
 [connection signal="pressed" from="Start Button" to="." method="_on_start_button_pressed"]
+[connection signal="pressed" from="Start Button" to="Start Button" method="_on_start_pressed"]
