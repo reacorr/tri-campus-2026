@@ -4,7 +4,7 @@ const SPEED = 300.0
 const JUMP_VELOCITY = -400.0
 
 func _ready():
-	$AnimationPlayer.play("idle")
+	$AnimatedSprite2D.play("idle")
 	$Camera2D.zoom = Vector2(3, 3) 
 
 func _physics_process(delta: float) -> void:
@@ -20,8 +20,14 @@ func _physics_process(delta: float) -> void:
 	# As good practice, you should replace UI actions with custom gameplay actions.
 	var direction := Input.get_axis("ui_left", "ui_right")
 	if direction:
+		if direction < 0:
+			$AnimatedSprite2D.flip_h = true
+		else:
+			$AnimatedSprite2D.flip_h = false
 		velocity.x = direction * SPEED
+		$AnimatedSprite2D.play("walking")
 	else:
 		velocity.x = move_toward(velocity.x, 0, SPEED)
+		$AnimatedSprite2D.play("idle")
 
 	move_and_slide()
