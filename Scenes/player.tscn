@@ -5,10 +5,6 @@
 [ext_resource type="Texture2D" uid="uid://dhmc2n018p3m0" path="res://Assets/mc_run.png" id="3_6t5aa"]
 [ext_resource type="Texture2D" uid="uid://dtfuuhy6v0euo" path="res://Assets/mc_yippee_jump.png" id="3_vgqql"]
 
-[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_f1ek2"]
-radius = 16.0
-height = 54.0
-
 [sub_resource type="AtlasTexture" id="AtlasTexture_vgqql"]
 atlas = ExtResource("1_v0iea")
 region = Rect2(0, 0, 64, 64)
@@ -139,14 +135,12 @@ animations = [{
 "speed": 5.0
 }]
 
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_f1ek2"]
+radius = 20.0
+height = 60.0
+
 [node name="Cat" type="CharacterBody2D" unique_id=1941018755]
 script = ExtResource("1_cvnsp")
-
-[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1779134820]
-position = Vector2(2, 3)
-shape = SubResource("CapsuleShape2D_f1ek2")
-
-[node name="Camera2D" type="Camera2D" parent="." unique_id=1155081791]
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=597789942]
 texture_filter = 1
@@ -154,3 +148,9 @@ sprite_frames = SubResource("SpriteFrames_7dp3o")
 animation = &"jumping"
 frame = 5
 frame_progress = 0.9526993
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1779134820]
+position = Vector2(2, 1)
+shape = SubResource("CapsuleShape2D_f1ek2")
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=1155081791]
