@@ -1,0 +1,41 @@
+[gd_scene format=3 uid="uid://bihqoje3v8tyb"]
+
+[ext_resource type="Texture2D" uid="uid://c687fuc67tanj" path="res://Assets/Start Button.png" id="1_bc6in"]
+[ext_resource type="Texture2D" uid="uid://bc7xque05u8ex" path="res://Assets/A Simple Treat Title Screen.png" id="1_os1p7"]
+[ext_resource type="Script" uid="uid://igyqnrnvfqpn" path="res://Scripts/title_screen.gd" id="1_qm42h"]
+[ext_resource type="Texture2D" uid="uid://cfvn07plut6ei" path="res://Assets/Hover Start Button.png" id="2_3lmtr"]
+[ext_resource type="Texture2D" uid="uid://dl1phbpw6vcbs" path="res://Assets/Pressed Start Button.png" id="2_gp2ta"]
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_qm42h"]
+texture = ExtResource("1_os1p7")
+
+[node name="TitleScreen" type="Control" unique_id=703479870]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_qm42h")
+
+[node name="Background" type="Panel" parent="." unique_id=629515839]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/panel = SubResource("StyleBoxTexture_qm42h")
+
+[node name="Start Button" type="TextureButton" parent="." unique_id=2106377535]
+layout_mode = 1
+offset_left = 594.0
+offset_top = 293.0
+offset_right = 1049.0
+offset_bottom = 485.0
+scale = Vector2(0.5, 0.5)
+texture_normal = ExtResource("1_bc6in")
+texture_pressed = ExtResource("2_gp2ta")
+texture_hover = ExtResource("2_3lmtr")
+
+[connection signal="pressed" from="Start Button" to="." method="_on_start_button_pressed"]
