@@ -1,0 +1,21 @@
+[gd_scene format=3 uid="uid://osnac8d7vsor"]
+
+[ext_resource type="Script" uid="uid://des4oor3gcv5j" path="res://Scripts/pick-up-accessory.gd" id="1_0qe06"]
+[ext_resource type="Texture2D" uid="uid://bgnwrb255o55k" path="res://Assets/Body Pillow.png" id="2_0qe06"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_pdimw"]
+
+[node name="Pickup Item" type="Area2D" unique_id=390458592]
+z_index = 2
+script = ExtResource("1_0qe06")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1014541605]
+z_index = 3
+texture_filter = 1
+texture = ExtResource("2_0qe06")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=511870860]
+texture_filter = 1
+shape = SubResource("RectangleShape2D_pdimw")
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]
