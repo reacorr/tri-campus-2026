@@ -3,6 +3,12 @@
 [ext_resource type="Texture2D" uid="uid://fq0uw20roa65" path="res://Assets/skybackground.png" id="1_nfp42"]
 [ext_resource type="PackedScene" uid="uid://d3blwew6fpb5b" path="res://Scenes/platform.tscn" id="2_4ph04"]
 [ext_resource type="PackedScene" uid="uid://cl3whq0m3i1ge" path="res://Scenes/player.tscn" id="3_oopfi"]
+[ext_resource type="PackedScene" uid="uid://bhttgyiod6l6u" path="res://Scenes/glasses-pickup.tscn" id="4_4ph04"]
+[ext_resource type="PackedScene" uid="uid://ds0dkvj6vb3rb" path="res://Scenes/equipped-glasses.tscn" id="4_12l26"]
+[ext_resource type="PackedScene" uid="uid://brylqep7sm683" path="res://Scenes/fedora-pickup.tscn" id="5_12l26"]
+[ext_resource type="PackedScene" uid="uid://bl2t0t3cnhun7" path="res://Scenes/equipped-fedora.tscn" id="5_j84td"]
+[ext_resource type="PackedScene" uid="uid://osnac8d7vsor" path="res://Scenes/bodypillow-pickup.tscn" id="6_j84td"]
+[ext_resource type="PackedScene" uid="uid://dr8afkd7qqn5l" path="res://Scenes/equipped-body-pillow.tscn" id="6_t77uf"]
 
 [node name="Level 3" type="Node2D" unique_id=200197903]
 
@@ -67,3 +73,15 @@ scale = Vector2(2, 2)
 [node name="StaticBody2D13" parent="." unique_id=1068323044 instance=ExtResource("2_4ph04")]
 position = Vector2(644, 613)
 scale = Vector2(2, 2)
+
+[node name="Pickup Item" parent="." unique_id=390458592 instance=ExtResource("4_4ph04")]
+position = Vector2(526, 167)
+accessory_to_give = ExtResource("4_12l26")
+
+[node name="Pickup Item2" parent="." unique_id=510801970 instance=ExtResource("5_12l26")]
+position = Vector2(382, 220)
+accessory_to_give = ExtResource("5_j84td")
+
+[node name="Pickup Item3" parent="." unique_id=1790388067 instance=ExtResource("6_j84td")]
+position = Vector2(90, 208)
+accessory_to_give = ExtResource("6_t77uf")

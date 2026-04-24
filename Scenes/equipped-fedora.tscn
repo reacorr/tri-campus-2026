@@ -1,0 +1,11 @@
+[gd_scene format=3 uid="uid://bl2t0t3cnhun7"]
+
+[ext_resource type="Texture2D" uid="uid://ib8ikarthxjj" path="res://Assets/Fedora.png" id="1_0mfu0"]
+[ext_resource type="Script" uid="uid://df1j3inijlbs2" path="res://Scripts/accessory.gd" id="2_w7ybc"]
+
+[node name="Fedora" type="Sprite2D" unique_id=49840364]
+z_index = 2
+texture_filter = 1
+texture = ExtResource("1_0mfu0")
+script = ExtResource("2_w7ybc")
+target_slot = "Head"
