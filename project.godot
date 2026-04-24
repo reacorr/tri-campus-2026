@@ -15,14 +15,9 @@ run/main_scene="uid://bnsdyerx1mg2u"
 config/features=PackedStringArray("4.6", "Forward Plus")
 config/icon="res://icon.svg"
 
-[autoload]
-
-DialogueManager="*uid://c5ur8yb3ds0am"
-
 [global_group]
 
 can_opener=""
-player=""
 
 [input]
 

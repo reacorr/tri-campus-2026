@@ -1,0 +1,156 @@
+[gd_scene format=3 uid="uid://cbc18oxta5lms"]
+
+[ext_resource type="Script" uid="uid://gdm8mum8pp46" path="res://Scripts/spoopy_player.gd" id="1_m23sc"]
+[ext_resource type="Texture2D" uid="uid://dxy6ywc2a4cp5" path="res://Assets/horror-assets/evil-catto-idle.png" id="1_t5n2b"]
+[ext_resource type="Texture2D" uid="uid://dtfuuhy6v0euo" path="res://Assets/mc_yippee_jump.png" id="2_m23sc"]
+[ext_resource type="Texture2D" uid="uid://dhmc2n018p3m0" path="res://Assets/mc_run.png" id="3_h0syt"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_t5n2b"]
+atlas = ExtResource("1_t5n2b")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_m23sc"]
+atlas = ExtResource("1_t5n2b")
+region = Rect2(64, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_h0syt"]
+atlas = ExtResource("1_t5n2b")
+region = Rect2(128, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_phpkx"]
+atlas = ExtResource("1_t5n2b")
+region = Rect2(192, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_4j0ga"]
+atlas = ExtResource("1_t5n2b")
+region = Rect2(256, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_1ulri"]
+atlas = ExtResource("1_t5n2b")
+region = Rect2(320, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_nmsrl"]
+atlas = ExtResource("2_m23sc")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_d15nb"]
+atlas = ExtResource("2_m23sc")
+region = Rect2(64, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_7iiy3"]
+atlas = ExtResource("2_m23sc")
+region = Rect2(128, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_s0y5o"]
+atlas = ExtResource("2_m23sc")
+region = Rect2(192, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_700ku"]
+atlas = ExtResource("2_m23sc")
+region = Rect2(256, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ws581"]
+atlas = ExtResource("2_m23sc")
+region = Rect2(320, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_tnnvr"]
+atlas = ExtResource("3_h0syt")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_uyanw"]
+atlas = ExtResource("3_h0syt")
+region = Rect2(64, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_wdq8r"]
+atlas = ExtResource("3_h0syt")
+region = Rect2(128, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_iu33t"]
+atlas = ExtResource("3_h0syt")
+region = Rect2(192, 0, 64, 64)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_3ccuu"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_t5n2b")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_m23sc")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_h0syt")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_phpkx")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_4j0ga")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_1ulri")
+}],
+"loop": true,
+"name": &"idle-spoopy",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_nmsrl")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_d15nb")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_7iiy3")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_s0y5o")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_700ku")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ws581")
+}],
+"loop": true,
+"name": &"jump",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_tnnvr")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_uyanw")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_wdq8r")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_iu33t")
+}],
+"loop": true,
+"name": &"run",
+"speed": 5.0
+}]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_rdni7"]
+radius = 16.0
+height = 56.0
+
+[node name="Node2D" type="CharacterBody2D" unique_id=87760306]
+script = ExtResource("1_m23sc")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=242746387]
+texture_filter = 1
+sprite_frames = SubResource("SpriteFrames_3ccuu")
+animation = &"idle-spoopy"
+frame = 5
+frame_progress = 0.26894996
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=2010881354]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=320049431]
+position = Vector2(2, 2)
+shape = SubResource("CapsuleShape2D_rdni7")
