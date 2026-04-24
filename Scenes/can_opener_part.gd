@@ -9,5 +9,5 @@ func _physics_process(delta: float) -> void:
 	var collision_info = move_and_collide(Vector2(0,0))
 	if collision_info:
 		$Sprite2D.visible = false
-		$CollisionPolygon2D.disabled = true
+		$Polygon2D.disabled = true
 		print("collided")
