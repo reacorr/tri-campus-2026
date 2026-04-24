@@ -5,48 +5,7 @@
 [ext_resource type="Script" uid="uid://cd1jlcoeh1vel" path="res://Scenes/can_opener_part.gd" id="3_didp7"]
 [ext_resource type="PackedScene" uid="uid://d3blwew6fpb5b" path="res://Scenes/platform.tscn" id="3_y4dr7"]
 [ext_resource type="Texture2D" uid="uid://10yfpyq70jgm" path="res://Assets/can_parts.png" id="4_lyd6k"]
-[ext_resource type="Script" uid="uid://cam4ahosyl0kf" path="res://Scenes/fish.gd" id="6_2a60c"]
-[ext_resource type="Texture2D" uid="uid://bdacdfkuefead" path="res://Assets/fish.png" id="7_4iphx"]
-
-[sub_resource type="AtlasTexture" id="AtlasTexture_jgkgd"]
-atlas = ExtResource("7_4iphx")
-region = Rect2(0, 0, 64, 64)
-
-[sub_resource type="AtlasTexture" id="AtlasTexture_bs12r"]
-atlas = ExtResource("7_4iphx")
-region = Rect2(64, 0, 64, 64)
-
-[sub_resource type="AtlasTexture" id="AtlasTexture_rqhku"]
-atlas = ExtResource("7_4iphx")
-region = Rect2(128, 0, 64, 64)
-
-[sub_resource type="AtlasTexture" id="AtlasTexture_cpkqv"]
-atlas = ExtResource("7_4iphx")
-region = Rect2(192, 0, 64, 64)
-
-[sub_resource type="SpriteFrames" id="SpriteFrames_d1mwp"]
-animations = [{
-"frames": [{
-"duration": 1.0,
-"texture": SubResource("AtlasTexture_jgkgd")
-}, {
-"duration": 1.0,
-"texture": SubResource("AtlasTexture_bs12r")
-}, {
-"duration": 1.0,
-"texture": SubResource("AtlasTexture_rqhku")
-}, {
-"duration": 1.0,
-"texture": SubResource("AtlasTexture_cpkqv")
-}],
-"loop": true,
-"name": &"default",
-"speed": 5.0
-}]
-
-[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_u1b78"]
-radius = 11.0
-height = 52.0
+[ext_resource type="PackedScene" uid="uid://derwm4meii5hj" path="res://Scenes/fish.tscn" id="6_didp7"]
 
 [node name="Level1" type="Node2D" unique_id=1206192144]
 
@@ -81,23 +40,10 @@ hframes = 5
 frame = 1
 
 [node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="CanOpenerPart" unique_id=560222571]
-polygon = PackedVector2Array(-1, -1, 7, -8, 6, -13, 7, -21, 13, -23, 17, -23, 30, -10, 8, 12, 7, 17, 3, 18, -2, 18, -6, 21, -16, 31, -21, 32, -28, 31, -30, 24, -28, 18, -21, 13)
+polygon = PackedVector2Array(-6, -3, 3, -11, 1, -16, 6, -24, 13, -27, 19, -25, 33, -10, 12, 14, 10, 19, 4, 20, -3, 25, -8, 30, -16, 34, -24, 35, -30, 31, -33, 25, -32, 18, -25, 11)
 
 [node name="Cat" parent="." unique_id=1941018755 instance=ExtResource("2_lyd6k")]
 position = Vector2(-531, 227)
 
-[node name="Fish" type="CharacterBody2D" parent="." unique_id=1169456147]
+[node name="Fish" parent="." unique_id=1633280610 instance=ExtResource("6_didp7")]
 position = Vector2(-37, 4)
-script = ExtResource("6_2a60c")
-time_walking = 5.0
-
-[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="Fish" unique_id=1135866126]
-texture_filter = 1
-position = Vector2(-380, 150)
-sprite_frames = SubResource("SpriteFrames_d1mwp")
-frame = 1
-frame_progress = 0.03274615
-
-[node name="CollisionShape2D" type="CollisionShape2D" parent="Fish" unique_id=1577552642]
-position = Vector2(-374, 150)
-shape = SubResource("CapsuleShape2D_u1b78")
