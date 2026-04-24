@@ -2,10 +2,20 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://gl83xahs0nr8"
+uid="uid://bdacdfkuefead"
 path="res://.godot/imported/fish.png-a4685f378b8cf206a737b60e7b38d4e8.ctex"
 metadata={
 "vram_texture": false
+}
+
+[deps]
+
+source_file="res://Assets/fish.png"
+dest_files=["res://.godot/imported/fish.png-a4685f378b8cf206a737b60e7b38d4e8.ctex"]
+
+[params]
+
+compress/mode=0
 compress/high_quality=false
 compress/lossy_quality=0.7
 compress/uastc_level=0

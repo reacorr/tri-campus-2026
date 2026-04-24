@@ -30,9 +30,9 @@ theme_override_styles/panel = SubResource("StyleBoxTexture_qm42h")
 
 [node name="Start Button" type="TextureButton" parent="." unique_id=2106377535]
 layout_mode = 1
-offset_left = 488.0
+offset_left = 482.0
 offset_top = 232.0
-offset_right = 943.0
+offset_right = 937.0
 offset_bottom = 424.0
 scale = Vector2(0.5, 0.5)
 pivot_offset = Vector2(227.5, 96)
