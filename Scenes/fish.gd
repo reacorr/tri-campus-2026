@@ -26,6 +26,6 @@ func _physics_process(delta: float) -> void:
 	for index in get_slide_collision_count():
 		var collision := get_slide_collision(index)
 		var body := collision.get_collider()
-		print("Collided with: ", body.name)
-		if (body.name == "Cat"):
+		#print("Collided with: ", body.name)
+		if (body.name == "Cat" or body.name == "Cat2"):
 			get_tree().reload_current_scene()
