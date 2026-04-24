@@ -1,20 +1,20 @@
 [gd_scene format=3 uid="uid://b02q6pt8uwknd"]
 
 [ext_resource type="Texture2D" uid="uid://fq0uw20roa65" path="res://Assets/skybackground.png" id="1_c5erv"]
-[ext_resource type="PackedScene" uid="uid://cl3whq0m3i1ge" path="res://Scenes/player.tscn" id="2_lyd6k"]
 [ext_resource type="Script" uid="uid://cd1jlcoeh1vel" path="res://Scenes/can_opener_part.gd" id="3_didp7"]
 [ext_resource type="PackedScene" uid="uid://d3blwew6fpb5b" path="res://Scenes/platform.tscn" id="3_y4dr7"]
 [ext_resource type="Texture2D" uid="uid://10yfpyq70jgm" path="res://Assets/can_parts.png" id="4_lyd6k"]
+[ext_resource type="PackedScene" uid="uid://dn7qf2dnujxjw" path="res://Scenes/playerWonky.tscn" id="6_2a60c"]
 [ext_resource type="PackedScene" uid="uid://derwm4meii5hj" path="res://Scenes/fish.tscn" id="6_didp7"]
 
 [node name="Level1" type="Node2D" unique_id=1206192144]
 
 [node name="background" type="TextureRect" parent="." unique_id=1223909139]
 texture_filter = 1
-offset_left = -667.0
-offset_top = -307.0
-offset_right = 485.0
-offset_bottom = 341.0
+offset_left = -797.0
+offset_top = -246.0
+offset_right = 355.0
+offset_bottom = 402.0
 texture = ExtResource("1_c5erv")
 
 [node name="StaticBody2D" parent="." unique_id=1775967015 instance=ExtResource("3_y4dr7")]
@@ -29,8 +29,16 @@ scale = Vector2(2, 2)
 position = Vector2(-247, 202)
 scale = Vector2(2, 2)
 
+[node name="StaticBody2D4" parent="." unique_id=1304823608 instance=ExtResource("3_y4dr7")]
+position = Vector2(-82, 136)
+scale = Vector2(2, 2)
+
+[node name="StaticBody2D5" parent="." unique_id=1281044740 instance=ExtResource("3_y4dr7")]
+position = Vector2(65, 52)
+scale = Vector2(2, 2)
+
 [node name="CanOpenerPart" type="CharacterBody2D" parent="." unique_id=1107674866]
-position = Vector2(-244, 143)
+position = Vector2(-96, -95)
 script = ExtResource("3_didp7")
 
 [node name="Sprite2D" type="Sprite2D" parent="CanOpenerPart" unique_id=2071063769]
@@ -42,8 +50,31 @@ frame = 1
 [node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="CanOpenerPart" unique_id=560222571]
 polygon = PackedVector2Array(-6, -3, 3, -11, 1, -16, 6, -24, 13, -27, 19, -25, 33, -10, 12, 14, 10, 19, 4, 20, -3, 25, -8, 30, -16, 34, -24, 35, -30, 31, -33, 25, -32, 18, -25, 11)
 
-[node name="Cat" parent="." unique_id=1941018755 instance=ExtResource("2_lyd6k")]
-position = Vector2(-531, 227)
-
 [node name="Fish" parent="." unique_id=1633280610 instance=ExtResource("6_didp7")]
 position = Vector2(-37, 4)
+
+[node name="StaticBody2D6" parent="." unique_id=1277202157 instance=ExtResource("3_y4dr7")]
+position = Vector2(63, -65)
+scale = Vector2(2, 2)
+
+[node name="StaticBody2D7" parent="." unique_id=623888446 instance=ExtResource("3_y4dr7")]
+position = Vector2(189, -65)
+scale = Vector2(2, 2)
+
+[node name="StaticBody2D8" parent="." unique_id=1024431258 instance=ExtResource("3_y4dr7")]
+position = Vector2(-155, -11)
+scale = Vector2(2, 2)
+
+[node name="Fish2" parent="." unique_id=1603887137 instance=ExtResource("6_didp7")]
+position = Vector2(188, -209)
+
+[node name="Cat2" parent="." unique_id=1941018755 instance=ExtResource("6_2a60c")]
+position = Vector2(-569, 231)
+
+[node name="StaticBody2D9" parent="." unique_id=1570016152 instance=ExtResource("3_y4dr7")]
+position = Vector2(-90, -150)
+scale = Vector2(2, 2)
+
+[node name="StaticBody2D10" parent="." unique_id=1018394038 instance=ExtResource("3_y4dr7")]
+position = Vector2(326, 4)
+scale = Vector2(2, 2)
