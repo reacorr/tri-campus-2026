@@ -1,0 +1,53 @@
+[gd_scene format=3 uid="uid://de4oaddhedosw"]
+
+[ext_resource type="Shader" uid="uid://c1hvyvjj2gbmv" path="res://Scenes/sky.gdshader" id="1_1q6tm"]
+[ext_resource type="Texture2D" uid="uid://fq0uw20roa65" path="res://Assets/skybackground.png" id="1_v3rpw"]
+[ext_resource type="PackedScene" uid="uid://cckjavee4t5e6" path="res://Scenes/player_platform,.tscn" id="2_12fag"]
+[ext_resource type="PackedScene" uid="uid://dafjlc8x04w3l" path="res://Scenes/platform_is_the_player.tscn" id="3_1q6tm"]
+[ext_resource type="Script" uid="uid://bb0rmbvyjma4i" path="res://Scripts/floor.gd" id="5_v36qu"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_v36qu"]
+shader = ExtResource("1_1q6tm")
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_1q6tm"]
+
+[node name="Level2" type="Node2D" unique_id=1178323142]
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=266088861]
+texture_filter = 1
+texture_repeat = 2
+material = SubResource("ShaderMaterial_v36qu")
+offset_left = -210.0
+offset_top = -104.0
+offset_right = 221.0
+offset_bottom = 173.0
+texture = ExtResource("1_v3rpw")
+
+[node name="Player Platform" parent="." unique_id=389360996 instance=ExtResource("2_12fag")]
+position = Vector2(-98, 58.000004)
+rotation = 1.5663849
+scale = Vector2(-1.5834507, 1.633703)
+
+[node name="Node2D" parent="." unique_id=55603891 instance=ExtResource("3_1q6tm")]
+position = Vector2(-107, -14)
+rotation = 1.5698323
+scale = Vector2(0.43829632, 0.680076)
+
+[node name="Player Platform2" parent="." unique_id=739558325 instance=ExtResource("2_12fag")]
+position = Vector2(-14, 54)
+
+[node name="Player Platform3" parent="." unique_id=1890745001 instance=ExtResource("2_12fag")]
+position = Vector2(48, 56)
+
+[node name="Player Platform4" parent="." unique_id=1703261524 instance=ExtResource("2_12fag")]
+position = Vector2(119, 56)
+
+[node name="floor" type="Area2D" parent="." unique_id=719342336]
+position = Vector2(0, 163)
+scale = Vector2(22.369051, -0.9760294)
+script = ExtResource("5_v36qu")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="floor" unique_id=2042395446]
+shape = SubResource("RectangleShape2D_1q6tm")
+
+[connection signal="body_entered" from="floor" to="floor" method="_on_body_entered"]

@@ -101,8 +101,9 @@ animations = [{
 "speed": 5.0
 }]
 
-[sub_resource type="RectangleShape2D" id="RectangleShape2D_0k0gd"]
-size = Vector2(32, 54)
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_ce7cj"]
+radius = 17.0
+height = 54.0
 
 [node name="Player Platform" type="StaticBody2D" unique_id=389360996]
 script = ExtResource("1_18oit")
@@ -111,7 +112,9 @@ script = ExtResource("1_18oit")
 texture_filter = 1
 sprite_frames = SubResource("SpriteFrames_0rbbi")
 animation = &"idle-platform"
+frame = 5
+frame_progress = 0.19580664
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1742858704]
 position = Vector2(2, 3)
-shape = SubResource("RectangleShape2D_0k0gd")
+shape = SubResource("CapsuleShape2D_ce7cj")

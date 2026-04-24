@@ -36,3 +36,7 @@ func _physics_process(delta: float) -> void:
 
 
 	move_and_slide()
+
+func respawn_player():
+	global_position = Vector2(100, 100) 
+	velocity = Vector2.ZERO
