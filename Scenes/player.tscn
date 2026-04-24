@@ -136,8 +136,8 @@ animations = [{
 }]
 
 [sub_resource type="CapsuleShape2D" id="CapsuleShape2D_f1ek2"]
-radius = 20.0
-height = 60.0
+radius = 19.0
+height = 58.0
 
 [node name="Cat" type="CharacterBody2D" unique_id=1941018755]
 script = ExtResource("1_cvnsp")
@@ -145,9 +145,7 @@ script = ExtResource("1_cvnsp")
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=597789942]
 texture_filter = 1
 sprite_frames = SubResource("SpriteFrames_7dp3o")
-animation = &"jumping"
-frame = 5
-frame_progress = 0.9526993
+animation = &"idle"
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1779134820]
 position = Vector2(2, 1)

@@ -1,0 +1,69 @@
+[gd_scene format=3 uid="uid://dduaja4lyyuy0"]
+
+[ext_resource type="Texture2D" uid="uid://fq0uw20roa65" path="res://Assets/skybackground.png" id="1_nfp42"]
+[ext_resource type="PackedScene" uid="uid://d3blwew6fpb5b" path="res://Scenes/platform.tscn" id="2_4ph04"]
+[ext_resource type="PackedScene" uid="uid://cl3whq0m3i1ge" path="res://Scenes/player.tscn" id="3_oopfi"]
+
+[node name="Level 3" type="Node2D" unique_id=200197903]
+
+[node name="Background" type="TextureRect" parent="." unique_id=1787310571]
+offset_left = -226.0
+offset_top = -178.0
+offset_right = 1377.3333
+offset_bottom = 784.0
+texture = ExtResource("1_nfp42")
+
+[node name="Cat" parent="." unique_id=1941018755 instance=ExtResource("3_oopfi")]
+position = Vector2(80, 66)
+
+[node name="StaticBody2D" parent="." unique_id=1775967015 instance=ExtResource("2_4ph04")]
+position = Vector2(112, 116)
+scale = Vector2(2, 2)
+
+[node name="StaticBody2D2" parent="." unique_id=528571111 instance=ExtResource("2_4ph04")]
+position = Vector2(240, 116)
+scale = Vector2(2, 2)
+
+[node name="StaticBody2D3" parent="." unique_id=1516927717 instance=ExtResource("2_4ph04")]
+position = Vector2(368, 116)
+scale = Vector2(2, 2)
+
+[node name="StaticBody2D4" parent="." unique_id=972971103 instance=ExtResource("2_4ph04")]
+position = Vector2(526, 206)
+scale = Vector2(2, 2)
+
+[node name="StaticBody2D5" parent="." unique_id=316606749 instance=ExtResource("2_4ph04")]
+position = Vector2(386, 260)
+scale = Vector2(2, 2)
+
+[node name="StaticBody2D6" parent="." unique_id=1960481267 instance=ExtResource("2_4ph04")]
+position = Vector2(262, 338)
+scale = Vector2(2, 2)
+
+[node name="StaticBody2D7" parent="." unique_id=1443639642 instance=ExtResource("2_4ph04")]
+position = Vector2(94, 257)
+scale = Vector2(2, 2)
+
+[node name="StaticBody2D8" parent="." unique_id=1504276880 instance=ExtResource("2_4ph04")]
+position = Vector2(113, 428)
+scale = Vector2(2, 2)
+
+[node name="StaticBody2D9" parent="." unique_id=564330776 instance=ExtResource("2_4ph04")]
+position = Vector2(-16, 116)
+scale = Vector2(2, 2)
+
+[node name="StaticBody2D10" parent="." unique_id=833642168 instance=ExtResource("2_4ph04")]
+position = Vector2(260, 613)
+scale = Vector2(2, 2)
+
+[node name="StaticBody2D11" parent="." unique_id=689366077 instance=ExtResource("2_4ph04")]
+position = Vector2(388, 613)
+scale = Vector2(2, 2)
+
+[node name="StaticBody2D12" parent="." unique_id=617859346 instance=ExtResource("2_4ph04")]
+position = Vector2(516, 613)
+scale = Vector2(2, 2)
+
+[node name="StaticBody2D13" parent="." unique_id=1068323044 instance=ExtResource("2_4ph04")]
+position = Vector2(644, 613)
+scale = Vector2(2, 2)
