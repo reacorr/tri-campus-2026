@@ -1,0 +1,56 @@
+[gd_scene format=3 uid="uid://b37f1xasmidg"]
+
+[ext_resource type="Texture2D" uid="uid://qrjn86j3aonx" path="res://Assets/horror-assets/evil-fih.png" id="1_j6pny"]
+[ext_resource type="Script" uid="uid://8b7urm6hjnsq" path="res://Scripts/evilfish.gd" id="1_l838b"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_oj8b5"]
+atlas = ExtResource("1_j6pny")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_7ne5x"]
+atlas = ExtResource("1_j6pny")
+region = Rect2(64, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_1ir65"]
+atlas = ExtResource("1_j6pny")
+region = Rect2(128, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_2txxb"]
+atlas = ExtResource("1_j6pny")
+region = Rect2(192, 0, 64, 64)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_w7msf"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_oj8b5")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_7ne5x")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_1ir65")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_2txxb")
+}],
+"loop": true,
+"name": &"default",
+"speed": 5.0
+}]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_l838b"]
+radius = 8.0
+height = 44.0
+
+[node name="Node2D" type="CharacterBody2D" unique_id=398022750]
+script = ExtResource("1_l838b")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1715053259]
+texture_filter = 1
+sprite_frames = SubResource("SpriteFrames_w7msf")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1220863431]
+texture_filter = 1
+position = Vector2(6, -5)
+shape = SubResource("CapsuleShape2D_l838b")
