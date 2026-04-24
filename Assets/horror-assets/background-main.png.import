@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://cgxefio07gtdb"
-path="res://.godot/imported/horror-esque.png-2ef617bef52aed03a35000a24b06cd84.ctex"
+uid="uid://fv5ma6ag5cep"
+path="res://.godot/imported/background-main.png-07919bfc0e2b9debf3be064c6eb52beb.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Scenes/horror-assets/horror-esque.png"
-dest_files=["res://.godot/imported/horror-esque.png-2ef617bef52aed03a35000a24b06cd84.ctex"]
+source_file="res://Assets/horror-assets/background-main.png"
+dest_files=["res://.godot/imported/background-main.png-07919bfc0e2b9debf3be064c6eb52beb.ctex"]
 
 [params]
 

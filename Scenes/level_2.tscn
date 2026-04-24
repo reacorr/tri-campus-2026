@@ -2,10 +2,17 @@
 
 [ext_resource type="Shader" uid="uid://c1hvyvjj2gbmv" path="res://Scenes/sky.gdshader" id="1_1q6tm"]
 [ext_resource type="Texture2D" uid="uid://fq0uw20roa65" path="res://Assets/skybackground.png" id="1_v3rpw"]
+[ext_resource type="Texture2D" uid="uid://fv5ma6ag5cep" path="res://Assets/horror-assets/background-main.png" id="2_2mgoq"]
 [ext_resource type="PackedScene" uid="uid://cckjavee4t5e6" path="res://Scenes/player_platform,.tscn" id="2_12fag"]
 [ext_resource type="PackedScene" uid="uid://dafjlc8x04w3l" path="res://Scenes/platform_is_the_player.tscn" id="3_1q6tm"]
+[ext_resource type="Texture2D" uid="uid://b7obpvrb3d6hh" path="res://Assets/horror-assets/background-transition.png" id="3_uhnj4"]
 [ext_resource type="Script" uid="uid://bb0rmbvyjma4i" path="res://Scripts/floor.gd" id="5_v36qu"]
 [ext_resource type="PackedScene" uid="uid://d3blwew6fpb5b" path="res://Scenes/platform.tscn" id="6_cggpd"]
+[ext_resource type="PackedScene" uid="uid://bjuie41egkavx" path="res://Scenes/spoopy_platform.tscn" id="9_uhnj4"]
+[ext_resource type="PackedScene" uid="uid://bbpd2xifompuf" path="res://Scenes/green-arm.tscn" id="10_42uki"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_42uki"]
+shader = ExtResource("1_1q6tm")
 
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_v36qu"]
 shader = ExtResource("1_1q6tm")
@@ -15,15 +22,26 @@ size = Vector2(46.671623, 20)
 
 [node name="Level2" type="Node2D" unique_id=1178323142]
 
-[node name="TextureRect5" type="TextureRect" parent="." unique_id=721715333]
+[node name="spoopy" type="TextureRect" parent="." unique_id=1231796942]
+texture_filter = 1
+texture_repeat = 2
+material = SubResource("ShaderMaterial_42uki")
+offset_left = 294.0
+offset_top = 1936.9999
+offset_right = 534.1287
+offset_bottom = 2107.5078
+scale = Vector2(7.5168004, 8.4864)
+texture = ExtResource("2_2mgoq")
+
+[node name="transition-spoopy" type="TextureRect" parent="." unique_id=721715333]
 texture_filter = 1
 texture_repeat = 2
 material = SubResource("ShaderMaterial_v36qu")
 offset_left = 289.0
 offset_top = 811.0
-offset_right = 1499.0
-offset_bottom = 1429.0
-texture = ExtResource("1_v3rpw")
+offset_right = 2101.0
+offset_bottom = 1943.0
+texture = ExtResource("3_uhnj4")
 
 [node name="TextureRect4" type="TextureRect" parent="." unique_id=933012860]
 texture_filter = 1
@@ -80,52 +98,61 @@ position = Vector2(9.38797, 0)
 scale = Vector2(1, 0.9999998)
 shape = SubResource("RectangleShape2D_1q6tm")
 
-[node name="Node2D2" type="Node2D" parent="." unique_id=1436583291]
+[node name="platforms" type="Node2D" parent="." unique_id=1436583291]
 position = Vector2(107, -23)
 rotation = -2.1508374
 
-[node name="Player Platform" parent="Node2D2" unique_id=389360996 instance=ExtResource("2_12fag")]
+[node name="Player Platform" parent="platforms" unique_id=389360996 instance=ExtResource("2_12fag")]
 position = Vector2(33.931534, -301.75928)
 rotation = 0.5756297
 scale = Vector2(1.5834507, -1.633703)
 
-[node name="Player Platform2" parent="Node2D2" unique_id=739558325 instance=ExtResource("2_12fag")]
+[node name="Player Platform2" parent="platforms" unique_id=739558325 instance=ExtResource("2_12fag")]
 position = Vector2(-1.6074977, -201.90446)
 rotation = 1.2879398
 scale = Vector2(0.99999994, 0.99999994)
 
-[node name="Player Platform3" parent="Node2D2" unique_id=1890745001 instance=ExtResource("2_12fag")]
+[node name="Player Platform3" parent="platforms" unique_id=1890745001 instance=ExtResource("2_12fag")]
 position = Vector2(2.4271927, -113.18175)
 rotation = 0.5692687
 
-[node name="Player Platform4" parent="Node2D2" unique_id=1703261524 instance=ExtResource("2_12fag")]
+[node name="Player Platform4" parent="platforms" unique_id=1703261524 instance=ExtResource("2_12fag")]
 position = Vector2(4.3557615, -10.296959)
 
-[node name="Player Platform5" parent="Node2D2" unique_id=534836664 instance=ExtResource("2_12fag")]
+[node name="Player Platform5" parent="platforms" unique_id=534836664 instance=ExtResource("2_12fag")]
 position = Vector2(-143.41904, 240.77994)
 rotation = 2.1505964
 
-[node name="Player Platform6" parent="Node2D2" unique_id=1851734568 instance=ExtResource("2_12fag")]
+[node name="Player Platform6" parent="platforms" unique_id=1851734568 instance=ExtResource("2_12fag")]
 position = Vector2(-92.7093, 165.21194)
 rotation = 2.1508374
 
-[node name="Player Platform7" parent="Node2D2" unique_id=1108321673 instance=ExtResource("2_12fag")]
+[node name="Player Platform7" parent="platforms" unique_id=1108321673 instance=ExtResource("2_12fag")]
 position = Vector2(-34.874794, 78.77023)
 rotation = 2.1508374
 
-[node name="Player Platform8" parent="Node2D2" unique_id=572257353 instance=ExtResource("2_12fag")]
+[node name="Player Platform8" parent="platforms" unique_id=572257353 instance=ExtResource("2_12fag")]
 position = Vector2(-299.64432, 475.5599)
 rotation = -2.5132742
 scale = Vector2(2.922099, 3.110214)
 
-[node name="Player Platform9" parent="Node2D2" unique_id=2055131894 instance=ExtResource("2_12fag")]
+[node name="Player Platform9" parent="platforms" unique_id=2055131894 instance=ExtResource("2_12fag")]
 position = Vector2(-273.21875, 345.82297)
 rotation = 2.1508374
 scale = Vector2(3, 3)
 
-[node name="StaticBody2D" parent="Node2D2" unique_id=1775967015 instance=ExtResource("6_cggpd")]
+[node name="StaticBody2D" parent="platforms" unique_id=1775967015 instance=ExtResource("6_cggpd")]
 position = Vector2(-294.9088, 338.78433)
 rotation = 2.1508374
 scale = Vector2(3.091682, 3.4745946)
+
+[node name="horror-stuff" type="Node2D" parent="." unique_id=1486079431]
+
+[node name="Spoopy Platform" parent="horror-stuff" unique_id=1726647034 instance=ExtResource("9_uhnj4")]
+position = Vector2(872.00006, 1695)
+scale = Vector2(-8.108945, 4.719071)
+
+[node name="can-part" parent="horror-stuff" unique_id=1116749896 instance=ExtResource("10_42uki")]
+position = Vector2(1056, 1573)
 
 [connection signal="body_entered" from="floor" to="floor" method="_on_body_entered"]

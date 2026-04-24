@@ -1,0 +1,18 @@
+[gd_scene format=3 uid="uid://bjuie41egkavx"]
+
+[ext_resource type="Texture2D" uid="uid://cgxefio07gtdb" path="res://Assets/horror-assets/horror-esque.png" id="1_w0vb2"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_i67i2"]
+size = Vector2(43.770042, 14.396851)
+
+[node name="Spoopy Platform" type="StaticBody2D" unique_id=1726647034]
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1747480193]
+texture_filter = 1
+position = Vector2(2, 1)
+texture = ExtResource("1_w0vb2")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1893033557]
+position = Vector2(1.9999999, 4.5)
+scale = Vector2(1.45099, 1.1808138)
+shape = SubResource("RectangleShape2D_i67i2")
