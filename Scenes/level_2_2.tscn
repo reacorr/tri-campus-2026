@@ -5,6 +5,7 @@
 [ext_resource type="Shader" uid="uid://c1hvyvjj2gbmv" path="res://Scenes/sky.gdshader" id="3_xg6ww"]
 [ext_resource type="Texture2D" uid="uid://fv5ma6ag5cep" path="res://Assets/horror-assets/background-main.png" id="4_lf0fy"]
 [ext_resource type="Texture2D" uid="uid://b7obpvrb3d6hh" path="res://Assets/horror-assets/background-transition.png" id="5_f0p21"]
+[ext_resource type="PackedScene" uid="uid://b37f1xasmidg" path="res://Scenes/EVILFISH.tscn" id="6_f0p21"]
 [ext_resource type="PackedScene" uid="uid://cbc18oxta5lms" path="res://Scenes/spoopy-player.tscn" id="6_lf0fy"]
 
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_mpcq0"]
@@ -170,6 +171,10 @@ scale = Vector2(-8.108945, 4.719071)
 position = Vector2(450, 2239)
 scale = Vector2(-3.5679357, 4.719071)
 
-[node name="Node2D" parent="." unique_id=87760306 instance=ExtResource("6_lf0fy")]
+[node name="Node2D" parent="." unique_id=398022750 instance=ExtResource("6_f0p21")]
+position = Vector2(-714.00006, 30)
+scale = Vector2(5, 5)
+
+[node name="Cat" parent="." unique_id=87760306 instance=ExtResource("6_lf0fy")]
 position = Vector2(-1108, -760)
 scale = Vector2(3, 3)
