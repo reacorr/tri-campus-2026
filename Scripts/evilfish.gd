@@ -29,3 +29,5 @@ func _physics_process(delta: float) -> void:
 		print("Collided with: ", body.name)
 		if (body.name == "Cat"):
 			get_tree().reload_current_scene()
+			# do jumpscare 
+			
