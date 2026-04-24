@@ -13,7 +13,7 @@ func _ready():
 	$Camera2D.zoom = Vector2(3, 3) 
 
 func _physics_process(delta: float) -> void:
-	if position.x > 20 or gravity_scale == -1:
+	if position.x > 40 or gravity_scale == -1:
 		up_direction = Vector2(0,1)
 		gravity_scale = -1
 		rotation_degrees = 180
@@ -49,5 +49,9 @@ func _physics_process(delta: float) -> void:
 		velocity.x = move_toward(velocity.x, 0, SPEED)
 		if not jumping:
 			$AnimatedSprite2D.play("idle")
+				
+	if position.x > 363:
+		if not get_tree().get_first_node_in_group("can_opener").is_visible():
+			print("yippee!")
 
 	move_and_slide()

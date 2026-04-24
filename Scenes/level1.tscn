@@ -1,20 +1,89 @@
 [gd_scene format=3 uid="uid://b02q6pt8uwknd"]
 
+[ext_resource type="Shader" uid="uid://c1hvyvjj2gbmv" path="res://Scenes/sky.gdshader" id="1_2a60c"]
 [ext_resource type="Texture2D" uid="uid://fq0uw20roa65" path="res://Assets/skybackground.png" id="1_c5erv"]
 [ext_resource type="Script" uid="uid://cd1jlcoeh1vel" path="res://Scenes/can_opener_part.gd" id="3_didp7"]
 [ext_resource type="PackedScene" uid="uid://d3blwew6fpb5b" path="res://Scenes/platform.tscn" id="3_y4dr7"]
 [ext_resource type="Texture2D" uid="uid://10yfpyq70jgm" path="res://Assets/can_parts.png" id="4_lyd6k"]
 [ext_resource type="PackedScene" uid="uid://dn7qf2dnujxjw" path="res://Scenes/playerWonky.tscn" id="6_2a60c"]
 [ext_resource type="PackedScene" uid="uid://derwm4meii5hj" path="res://Scenes/fish.tscn" id="6_didp7"]
+[ext_resource type="Script" uid="uid://c23s628qj11wm" path="res://Scenes/top_wall.gd" id="8_4iphx"]
+[ext_resource type="Script" uid="uid://choufts7qdpxb" path="res://Scenes/bottom_wall.gd" id="8_jgkgd"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_4iphx"]
+shader = ExtResource("1_2a60c")
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_jgkgd"]
+shader = ExtResource("1_2a60c")
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_bs12r"]
+shader = ExtResource("1_2a60c")
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_rqhku"]
+shader = ExtResource("1_2a60c")
+
+[sub_resource type="WorldBoundaryShape2D" id="WorldBoundaryShape2D_2a60c"]
+distance = -447.0
+
+[sub_resource type="WorldBoundaryShape2D" id="WorldBoundaryShape2D_4iphx"]
+normal = Vector2(0.0032894558, 0.9999946)
+distance = -355.99478
 
 [node name="Level1" type="Node2D" unique_id=1206192144]
 
 [node name="background" type="TextureRect" parent="." unique_id=1223909139]
 texture_filter = 1
-offset_left = -797.0
-offset_top = -246.0
-offset_right = 355.0
-offset_bottom = 402.0
+texture_repeat = 2
+material = SubResource("ShaderMaterial_4iphx")
+offset_left = -1133.0
+offset_top = -420.0
+offset_right = 19.0
+offset_bottom = 228.0
+texture = ExtResource("1_c5erv")
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=1141240797]
+texture_filter = 1
+texture_repeat = 2
+material = SubResource("ShaderMaterial_jgkgd")
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = 18.0
+offset_top = -420.0
+offset_right = 1170.0
+offset_bottom = 228.0
+grow_horizontal = 0
+texture = ExtResource("1_c5erv")
+
+[node name="TextureRect2" type="TextureRect" parent="." unique_id=1206914611]
+texture_filter = 1
+texture_repeat = 2
+material = SubResource("ShaderMaterial_bs12r")
+anchors_preset = 2
+anchor_top = 1.0
+anchor_bottom = 1.0
+offset_left = -1133.0
+offset_top = 228.0
+offset_right = 19.0
+offset_bottom = 876.0
+grow_vertical = 0
+texture = ExtResource("1_c5erv")
+
+[node name="TextureRect3" type="TextureRect" parent="." unique_id=489866816]
+texture_filter = 1
+texture_repeat = 2
+material = SubResource("ShaderMaterial_rqhku")
+anchors_preset = 3
+anchor_left = 1.0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 18.0
+offset_top = 228.0
+offset_right = 1170.0
+offset_bottom = 876.0
+grow_horizontal = 0
+grow_vertical = 0
 texture = ExtResource("1_c5erv")
 
 [node name="StaticBody2D" parent="." unique_id=1775967015 instance=ExtResource("3_y4dr7")]
@@ -37,8 +106,8 @@ scale = Vector2(2, 2)
 position = Vector2(65, 52)
 scale = Vector2(2, 2)
 
-[node name="CanOpenerPart" type="CharacterBody2D" parent="." unique_id=1107674866]
-position = Vector2(-96, -95)
+[node name="CanOpenerPart" type="CharacterBody2D" parent="." unique_id=1107674866 groups=["can_opener"]]
+position = Vector2(-427, -18)
 script = ExtResource("3_didp7")
 
 [node name="Sprite2D" type="Sprite2D" parent="CanOpenerPart" unique_id=2071063769]
@@ -62,14 +131,14 @@ position = Vector2(189, -65)
 scale = Vector2(2, 2)
 
 [node name="StaticBody2D8" parent="." unique_id=1024431258 instance=ExtResource("3_y4dr7")]
-position = Vector2(-155, -11)
+position = Vector2(-153, 7)
 scale = Vector2(2, 2)
 
 [node name="Fish2" parent="." unique_id=1603887137 instance=ExtResource("6_didp7")]
-position = Vector2(188, -209)
+position = Vector2(196, -188)
 
 [node name="Cat2" parent="." unique_id=1941018755 instance=ExtResource("6_2a60c")]
-position = Vector2(-569, 231)
+position = Vector2(-526, 216)
 
 [node name="StaticBody2D9" parent="." unique_id=1570016152 instance=ExtResource("3_y4dr7")]
 position = Vector2(-90, -150)
@@ -78,3 +147,26 @@ scale = Vector2(2, 2)
 [node name="StaticBody2D10" parent="." unique_id=1018394038 instance=ExtResource("3_y4dr7")]
 position = Vector2(326, 4)
 scale = Vector2(2, 2)
+
+[node name="StaticBody2D11" parent="." unique_id=2114928069 instance=ExtResource("3_y4dr7")]
+position = Vector2(-283, -149)
+scale = Vector2(2, 2)
+
+[node name="StaticBody2D12" parent="." unique_id=1981142418 instance=ExtResource("3_y4dr7")]
+position = Vector2(-422, -85)
+scale = Vector2(2, 2)
+
+[node name="bottom wall" type="Area2D" parent="." unique_id=1258530306]
+script = ExtResource("8_jgkgd")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="bottom wall" unique_id=1665813407]
+shape = SubResource("WorldBoundaryShape2D_2a60c")
+
+[node name="top wall" type="Area2D" parent="." unique_id=23197396]
+script = ExtResource("8_4iphx")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="top wall" unique_id=1835276783]
+shape = SubResource("WorldBoundaryShape2D_4iphx")
+
+[connection signal="body_entered" from="bottom wall" to="bottom wall" method="_on_body_entered"]
+[connection signal="body_entered" from="top wall" to="top wall" method="_on_body_entered"]
