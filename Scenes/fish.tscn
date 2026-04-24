@@ -1,0 +1,58 @@
+[gd_scene format=3 uid="uid://derwm4meii5hj"]
+
+[ext_resource type="Script" uid="uid://cam4ahosyl0kf" path="res://Scenes/fish.gd" id="1_c4ibo"]
+[ext_resource type="Texture2D" uid="uid://bdacdfkuefead" path="res://Assets/fish.png" id="2_4fqy1"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_jgkgd"]
+atlas = ExtResource("2_4fqy1")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_bs12r"]
+atlas = ExtResource("2_4fqy1")
+region = Rect2(64, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_rqhku"]
+atlas = ExtResource("2_4fqy1")
+region = Rect2(128, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_cpkqv"]
+atlas = ExtResource("2_4fqy1")
+region = Rect2(192, 0, 64, 64)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_d1mwp"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_jgkgd")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_bs12r")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_rqhku")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_cpkqv")
+}],
+"loop": true,
+"name": &"default",
+"speed": 5.0
+}]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_u1b78"]
+radius = 13.0
+height = 52.0
+
+[node name="Fish" type="CharacterBody2D" unique_id=1633280610]
+script = ExtResource("1_c4ibo")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=318195251]
+texture_filter = 1
+position = Vector2(-380, 150)
+sprite_frames = SubResource("SpriteFrames_d1mwp")
+frame = 1
+frame_progress = 0.03274615
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1146257684]
+position = Vector2(-374, 150)
+shape = SubResource("CapsuleShape2D_u1b78")
