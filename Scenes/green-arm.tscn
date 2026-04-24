@@ -6,12 +6,13 @@
 [node name="Node2D" type="CharacterBody2D" unique_id=1116749896]
 script = ExtResource("2_v6n1b")
 
+[node name="Polygon2D" type="CollisionPolygon2D" parent="." unique_id=1796606194]
+position = Vector2(19, -10)
+rotation = 0.9326956
+polygon = PackedVector2Array(-18.312244, 16.29913, -10.487517, 20.856941, -5.668146, 24.430965, -7.293148, 56.840214, -1.6705484, 61.00991, 1.7229223, 59.79157, 5.2969484, 54.972195, 4.5932693, 35.77572, 8.34785, 27.355316, 4.9273787, 23.573734, 4.097149, 17.978136, 11.687316, 16.13712, 8.54695, -9.8463, 3.9351368, -12.021427, -6.4528303, -9.765293, -9.431186, -5.749151, -11.398754, 0.26156235, -11.371752, 5.261488, -10.541521, 10.857086, -14.115546, 15.676458)
+
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=1289329988]
 texture_filter = 1
 texture = ExtResource("1_4gsyi")
 hframes = 5
 frame = 2
-
-[node name="Polygon2D" type="CollisionPolygon2D" parent="." unique_id=1796606194]
-position = Vector2(-0.99999964, 5)
-rotation = 0.9326956

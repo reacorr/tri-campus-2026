@@ -7,7 +7,7 @@ const JUMP_COOLDOWN = 0.3
 var current_jump_period = 0
 
 func _ready():
-	$Camera2D.zoom = Vector2(3, 3) 
+	$Camera2D.zoom = Vector2(1, 1) 
 
 func _physics_process(delta: float) -> void:
 	if current_jump_period:
