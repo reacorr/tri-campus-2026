@@ -1,0 +1,61 @@
+[gd_scene format=3 uid="uid://dvcuc2xokhtal"]
+
+[ext_resource type="Texture2D" uid="uid://5e0jvlapf0u" path="res://Assets/horror-assets/evil-catto-jumpscare.png" id="1_s623n"]
+[ext_resource type="Script" uid="uid://dulvk7trkswr7" path="res://Scripts/jumpscare.gd" id="1_xq14c"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_w7msf"]
+atlas = ExtResource("1_s623n")
+region = Rect2(0, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_o0b4c"]
+atlas = ExtResource("1_s623n")
+region = Rect2(32, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ltoxp"]
+atlas = ExtResource("1_s623n")
+region = Rect2(64, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_rw8ei"]
+atlas = ExtResource("1_s623n")
+region = Rect2(96, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_pyvsp"]
+atlas = ExtResource("1_s623n")
+region = Rect2(128, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_wb3xw"]
+atlas = ExtResource("1_s623n")
+region = Rect2(160, 0, 32, 32)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_xq14c"]
+animations = [{
+"frames": [{
+"duration": 8.0,
+"texture": SubResource("AtlasTexture_w7msf")
+}, {
+"duration": 2.0,
+"texture": SubResource("AtlasTexture_o0b4c")
+}, {
+"duration": 2.0,
+"texture": SubResource("AtlasTexture_ltoxp")
+}, {
+"duration": 2.0,
+"texture": SubResource("AtlasTexture_rw8ei")
+}, {
+"duration": 4.0,
+"texture": SubResource("AtlasTexture_pyvsp")
+}, {
+"duration": 8.0,
+"texture": SubResource("AtlasTexture_wb3xw")
+}],
+"loop": false,
+"name": &"default",
+"speed": 5.0
+}]
+
+[node name="Node2D" type="Node2D" unique_id=1793453127]
+script = ExtResource("1_xq14c")
+
+[node name="AnimatedSprite2D2" type="AnimatedSprite2D" parent="." unique_id=1358921117]
+texture_filter = 1
+sprite_frames = SubResource("SpriteFrames_xq14c")
