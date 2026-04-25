@@ -12,6 +12,7 @@
 [ext_resource type="AudioStream" uid="uid://2dod85a47qnc" path="res://Assets/dragon-studio-keyboard-typing-sound-effect-335503.mp3" id="10_bs12r"]
 [ext_resource type="AudioStream" uid="uid://wiavgwpxxha4" path="res://Assets/a_simple_treat_audio (1).mp3" id="11_rqhku"]
 [ext_resource type="AudioStream" uid="uid://bjfg88opbok02" path="res://Assets/kaitlin level1 part 2.mp3" id="12_cpkqv"]
+[ext_resource type="PackedScene" path="res://Scenes/signs.tscn" id="13_d1mwp"]
 
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_4iphx"]
 shader = ExtResource("1_2a60c")
@@ -108,6 +109,13 @@ scale = Vector2(2, 2)
 [node name="StaticBody2D5" parent="." unique_id=1281044740 instance=ExtResource("3_y4dr7")]
 position = Vector2(65, 52)
 scale = Vector2(2, 2)
+
+[node name="Signs" parent="." unique_id=856491194 instance=ExtResource("13_d1mwp")]
+position = Vector2(-484, 248)
+frame = 4
+
+[node name="Signs2" parent="." unique_id=890901819 instance=ExtResource("13_d1mwp")]
+position = Vector2(292, -31)
 
 [node name="CanOpenerPart" type="CharacterBody2D" parent="." unique_id=1107674866 groups=["can_opener"]]
 position = Vector2(-427, -18)
