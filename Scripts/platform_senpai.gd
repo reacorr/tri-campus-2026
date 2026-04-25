@@ -28,7 +28,7 @@ var romance_dialogue = {
 	},
 	
 	"win": {
-		"text": "You've made me the happiest s-senpai!~ Take this...",
+		"text": "You've made me the happiest s-senpai!~ Take this gear...",
 		"choices": {
 			"Many Thanks! *Take Item*": "end_game"
 		}

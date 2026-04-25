@@ -38,7 +38,7 @@ text = "Hi there!"
 autowrap_mode = 2
 
 [node name="Choice Container" type="HBoxContainer" parent="." unique_id=520180662]
-offset_left = 46.0
-offset_top = 205.0
-offset_right = 606.0
-offset_bottom = 317.0
+offset_left = 121.0
+offset_top = 196.0
+offset_right = 320.0
+offset_bottom = 283.0

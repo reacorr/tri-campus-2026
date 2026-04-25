@@ -1,5 +1,6 @@
 [gd_scene format=3 uid="uid://dduaja4lyyuy0"]
 
+[ext_resource type="Shader" uid="uid://c1hvyvjj2gbmv" path="res://Scenes/sky.gdshader" id="1_g5dgt"]
 [ext_resource type="Texture2D" uid="uid://fq0uw20roa65" path="res://Assets/skybackground.png" id="1_nfp42"]
 [ext_resource type="PackedScene" uid="uid://d3blwew6fpb5b" path="res://Scenes/platform.tscn" id="2_4ph04"]
 [ext_resource type="PackedScene" uid="uid://cl3whq0m3i1ge" path="res://Scenes/player.tscn" id="3_oopfi"]
@@ -10,29 +11,56 @@
 [ext_resource type="PackedScene" uid="uid://osnac8d7vsor" path="res://Scenes/bodypillow-pickup.tscn" id="6_j84td"]
 [ext_resource type="PackedScene" uid="uid://dr8afkd7qqn5l" path="res://Scenes/equipped-body-pillow.tscn" id="6_t77uf"]
 [ext_resource type="PackedScene" uid="uid://b5mtg52sbkwmh" path="res://Scenes/platform_senpai.tscn" id="10_aqejk"]
+[ext_resource type="PackedScene" uid="uid://dgn2d6d8xnu1l" path="res://Scenes/signs.tscn" id="11_u35u0"]
+[ext_resource type="PackedScene" path="res://Scenes/fish.tscn" id="13_3rwm3"]
+[ext_resource type="Texture2D" uid="uid://djk6hnombbuoa" path="res://Assets/Cage.png" id="14_lmqfg"]
+[ext_resource type="Texture2D" uid="uid://10yfpyq70jgm" path="res://Assets/can_parts.png" id="14_nfbqa"]
+[ext_resource type="Script" uid="uid://bb0rmbvyjma4i" path="res://Scripts/floor.gd" id="16_hyhto"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_3rwm3"]
+shader = ExtResource("1_g5dgt")
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_nfbqa"]
+size = Vector2(86, 78)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_knvxs"]
+size = Vector2(1748, 58)
 
 [node name="Level 3" type="Node2D" unique_id=200197903]
 
 [node name="Background" type="TextureRect" parent="." unique_id=1787310571]
-offset_left = -226.0
-offset_top = -178.0
-offset_right = 1377.3333
-offset_bottom = 784.0
+texture_filter = 1
+material = SubResource("ShaderMaterial_3rwm3")
+offset_left = -488.0
+offset_top = -277.0
+offset_right = 1435.0
+offset_bottom = 971.0
 texture = ExtResource("1_nfp42")
+
+[node name="Signs" parent="." unique_id=856491194 instance=ExtResource("11_u35u0")]
+position = Vector2(402, 83)
+frame = 2
+
+[node name="Signs2" parent="." unique_id=1579487567 instance=ExtResource("11_u35u0")]
+position = Vector2(158, 394)
+frame = 2
+
+[node name="Signs3" parent="." unique_id=970892637 instance=ExtResource("11_u35u0")]
+position = Vector2(246, 579)
 
 [node name="Cat" parent="." unique_id=1941018755 groups=["player"] instance=ExtResource("3_oopfi")]
 position = Vector2(80, 66)
 
 [node name="Pickup Item" parent="." unique_id=390458592 instance=ExtResource("4_4ph04")]
-position = Vector2(526, 167)
+position = Vector2(490, 170)
 accessory_to_give = ExtResource("4_12l26")
 
 [node name="Pickup Item2" parent="." unique_id=510801970 instance=ExtResource("5_12l26")]
-position = Vector2(382, 220)
+position = Vector2(355, 219)
 accessory_to_give = ExtResource("5_j84td")
 
 [node name="Pickup Item3" parent="." unique_id=1790388067 instance=ExtResource("6_j84td")]
-position = Vector2(258, 283)
+position = Vector2(226, 297)
 accessory_to_give = ExtResource("6_t77uf")
 
 [node name="Platforms" type="Node2D" parent="." unique_id=1349929636]
@@ -89,5 +117,56 @@ scale = Vector2(2, 2)
 position = Vector2(644, 613)
 scale = Vector2(2, 2)
 
+[node name="StaticBody2D14" parent="Platforms" unique_id=2086123355 instance=ExtResource("2_4ph04")]
+position = Vector2(807, 554)
+scale = Vector2(2, 2)
+
+[node name="StaticBody2D15" parent="Platforms" unique_id=398046290 instance=ExtResource("2_4ph04")]
+position = Vector2(964, 489)
+scale = Vector2(2, 2)
+
+[node name="StaticBody2D16" parent="Platforms" unique_id=2090751607 instance=ExtResource("2_4ph04")]
+position = Vector2(1091, 488)
+scale = Vector2(2, 2)
+
 [node name="Platform Senpai" parent="." unique_id=1160025038 instance=ExtResource("10_aqejk")]
-position = Vector2(666, 568)
+position = Vector2(991, 441)
+
+[node name="Fish" parent="." unique_id=1633280610 instance=ExtResource("13_3rwm3")]
+position = Vector2(485, 236)
+
+[node name="Fish2" parent="." unique_id=89643192 instance=ExtResource("13_3rwm3")]
+position = Vector2(763, 419)
+
+[node name="Fish3" parent="." unique_id=1904362275 instance=ExtResource("13_3rwm3")]
+position = Vector2(997, 424)
+
+[node name="Gear" type="Area2D" parent="." unique_id=1323078266]
+position = Vector2(1087, 436)
+
+[node name="Sprite2D" type="Sprite2D" parent="Gear" unique_id=1414669882]
+texture_filter = 1
+position = Vector2(-1, -5)
+texture = ExtResource("14_nfbqa")
+hframes = 5
+frame = 3
+
+[node name="Cage" type="StaticBody2D" parent="Gear" unique_id=984911434]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Gear/Cage" unique_id=262568697]
+position = Vector2(-1, -5)
+shape = SubResource("RectangleShape2D_nfbqa")
+
+[node name="Sprite2D" type="Sprite2D" parent="Gear/Cage" unique_id=1347326804]
+texture_filter = 1
+texture = ExtResource("14_lmqfg")
+
+[node name="Floor" type="Area2D" parent="." unique_id=1181442822]
+position = Vector2(163, 654)
+script = ExtResource("16_hyhto")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Floor" unique_id=2023146434]
+position = Vector2(380, 301)
+shape = SubResource("RectangleShape2D_knvxs")
+
+[connection signal="body_entered" from="Floor" to="Floor" method="_on_body_entered"]
