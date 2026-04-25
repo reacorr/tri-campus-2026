@@ -1,0 +1,11 @@
+[gd_scene format=3 uid="uid://bq64gh1kijhoh"]
+
+[ext_resource type="VideoStream" uid="uid://cj84u6kaiqlh6" path="res://Assets/finalScene.ogv" id="1_l225o"]
+
+[node name="FinalScene" type="Node2D" unique_id=532379820]
+
+[node name="VideoStreamPlayer" type="VideoStreamPlayer" parent="." unique_id=1603701341]
+offset_right = 40.0
+offset_bottom = 40.0
+stream = ExtResource("1_l225o")
+autoplay = true
