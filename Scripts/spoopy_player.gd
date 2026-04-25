@@ -6,9 +6,15 @@ var jumping = false
 const JUMP_COOLDOWN = 0.3
 var current_jump_period = 0
 
+var sounds : Array[Node]
+
 func _ready():
 	$AnimatedSprite2D.play("idle-spoopy")
 	$Camera2D.zoom = Vector2(1, 1) 
+	sounds = get_tree().get_nodes_in_group("sound")
+	for i in sounds:
+		if i.name == "FirstAudio":
+			i.play()
 
 func _physics_process(delta: float) -> void:
 	if current_jump_period:

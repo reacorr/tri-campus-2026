@@ -8,6 +8,7 @@
 [ext_resource type="Texture2D" uid="uid://b7obpvrb3d6hh" path="res://Assets/horror-assets/background-transition.png" id="5_f0p21"]
 [ext_resource type="PackedScene" uid="uid://b37f1xasmidg" path="res://Scenes/EVILFISH.tscn" id="6_f0p21"]
 [ext_resource type="PackedScene" uid="uid://cbc18oxta5lms" path="res://Scenes/spoopy-player.tscn" id="6_lf0fy"]
+[ext_resource type="AudioStream" uid="uid://b4bfvrtsgscx2" path="res://Assets/reannhorror.mp3" id="9_mpcq0"]
 
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_mpcq0"]
 shader = ExtResource("3_xg6ww")
@@ -283,3 +284,6 @@ shape = SubResource("RectangleShape2D_acc1b")
 [node name="CollisionShape2D2" type="CollisionShape2D" parent="Node2D" unique_id=1865080109]
 position = Vector2(1797, 137.5)
 shape = SubResource("RectangleShape2D_mpcq0")
+
+[node name="FirstAudio" type="AudioStreamPlayer2D" parent="." unique_id=1943718721 groups=["sound"]]
+stream = ExtResource("9_mpcq0")
