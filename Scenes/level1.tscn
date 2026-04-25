@@ -2,8 +2,8 @@
 
 [ext_resource type="Shader" uid="uid://c1hvyvjj2gbmv" path="res://Scenes/sky.gdshader" id="1_2a60c"]
 [ext_resource type="Texture2D" uid="uid://fq0uw20roa65" path="res://Assets/skybackground.png" id="1_c5erv"]
-[ext_resource type="Script" uid="uid://cd1jlcoeh1vel" path="res://Scenes/can_opener_part.gd" id="3_didp7"]
 [ext_resource type="PackedScene" uid="uid://d3blwew6fpb5b" path="res://Scenes/platform.tscn" id="3_y4dr7"]
+[ext_resource type="Script" uid="uid://c6i7gumjgqapu" path="res://Scripts/can_opener_part_2.gd" id="4_jgkgd"]
 [ext_resource type="Texture2D" uid="uid://10yfpyq70jgm" path="res://Assets/can_parts.png" id="4_lyd6k"]
 [ext_resource type="PackedScene" uid="uid://dn7qf2dnujxjw" path="res://Scenes/playerWonky.tscn" id="6_2a60c"]
 [ext_resource type="PackedScene" uid="uid://derwm4meii5hj" path="res://Scenes/fish.tscn" id="6_didp7"]
@@ -108,7 +108,7 @@ scale = Vector2(2, 2)
 
 [node name="CanOpenerPart" type="CharacterBody2D" parent="." unique_id=1107674866 groups=["can_opener"]]
 position = Vector2(-427, -18)
-script = ExtResource("3_didp7")
+script = ExtResource("4_jgkgd")
 
 [node name="Sprite2D" type="Sprite2D" parent="CanOpenerPart" unique_id=2071063769]
 texture_filter = 1
