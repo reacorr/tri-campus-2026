@@ -1,11 +1,18 @@
 [gd_scene format=3 uid="uid://bq64gh1kijhoh"]
 
+[ext_resource type="Script" uid="uid://b7ww0serco08l" path="res://Scenes/final_scene.gd" id="1_fi7pp"]
 [ext_resource type="VideoStream" uid="uid://cj84u6kaiqlh6" path="res://Assets/finalScene.ogv" id="1_l225o"]
+[ext_resource type="AudioStream" uid="uid://c0cvp5j7ajrvm" path="res://Assets/tri-campus2026.mp3" id="3_26gof"]
 
 [node name="FinalScene" type="Node2D" unique_id=532379820]
+script = ExtResource("1_fi7pp")
 
 [node name="VideoStreamPlayer" type="VideoStreamPlayer" parent="." unique_id=1603701341]
 offset_right = 40.0
 offset_bottom = 40.0
+scale = Vector2(0.7, 0.7)
 stream = ExtResource("1_l225o")
 autoplay = true
+
+[node name="Audio" type="AudioStreamPlayer2D" parent="." unique_id=936165963 groups=["sound"]]
+stream = ExtResource("3_26gof")
