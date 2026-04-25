@@ -4,9 +4,10 @@
 [ext_resource type="Texture2D" uid="uid://fq0uw20roa65" path="res://Assets/skybackground.png" id="1_v3rpw"]
 [ext_resource type="PackedScene" uid="uid://cckjavee4t5e6" path="res://Scenes/player_platform,.tscn" id="2_12fag"]
 [ext_resource type="PackedScene" uid="uid://dafjlc8x04w3l" path="res://Scenes/platform_is_the_player.tscn" id="3_1q6tm"]
-[ext_resource type="Script" path="res://Scripts/floor.gd" id="5_v36qu"]
+[ext_resource type="PackedScene" path="res://Scenes/signs.tscn" id="5_2mgoq"]
+[ext_resource type="Script" uid="uid://bb0rmbvyjma4i" path="res://Scripts/floor.gd" id="5_v36qu"]
 [ext_resource type="AudioStream" uid="uid://dwedb4kq7tkfh" path="res://Assets/reann2.mp3" id="7_2mgoq"]
-[ext_resource type="Script" path="res://Scripts/transition-to-22.gd" id="7_055b2"]
+[ext_resource type="Script" uid="uid://c2ui6i57dcmfg" path="res://Scripts/transition-to-22.gd" id="7_055b2"]
 
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_v36qu"]
 shader = ExtResource("1_1q6tm")
@@ -166,6 +167,18 @@ shape = SubResource("RectangleShape2D_1q6tm")
 position = Vector2(-1054, 119)
 rotation = -2.1508374
 
+[node name="Signs" parent="platforms" unique_id=856491194 instance=ExtResource("5_2mgoq")]
+position = Vector2(-506.69833, 875.49585)
+rotation = 2.1508374
+scale = Vector2(1.57, 1.3700001)
+frame = 2
+
+[node name="Signs2" parent="platforms" unique_id=1777352481 instance=ExtResource("5_2mgoq")]
+position = Vector2(-163.57573, 112.800606)
+rotation = 2.1508374
+scale = Vector2(0.75500023, 0.66500014)
+frame = 4
+
 [node name="Player Platform" parent="platforms" unique_id=389360996 instance=ExtResource("2_12fag")]
 position = Vector2(74.25686, -357.8295)
 rotation = 0.5756297
@@ -188,8 +201,8 @@ rotation = -2.5132742
 scale = Vector2(2.922099, 3.110214)
 
 [node name="Player Platform9" parent="platforms" unique_id=2055131894 instance=ExtResource("2_12fag")]
-position = Vector2(-561.1463, 655.7063)
-rotation = -0.3693285
+position = Vector2(-494.72046, 672.92847)
+rotation = 0.6141123
 scale = Vector2(3, 3)
 
 [node name="Player Platform10" parent="platforms" unique_id=262888008 instance=ExtResource("2_12fag")]
@@ -223,6 +236,10 @@ scale = Vector2(4.9604006, 5.1589584)
 position = Vector2(57.550873, 539.8369)
 rotation = 5.274789
 scale = Vector2(4.9604006, 5.1589584)
+
+[node name="Player Platform5" parent="platforms" unique_id=1059434049 instance=ExtResource("2_12fag")]
+position = Vector2(242.35129, -216.6053)
+rotation = 0.5692687
 
 [node name="floor2" type="Area2D" parent="." unique_id=911071174]
 position = Vector2(-1444.9999, -362)

@@ -6,6 +6,7 @@
 [ext_resource type="Texture2D" uid="uid://fq0uw20roa65" path="res://Assets/skybackground.png" id="4_acc1b"]
 [ext_resource type="Texture2D" uid="uid://fv5ma6ag5cep" path="res://Assets/horror-assets/background-main.png" id="4_lf0fy"]
 [ext_resource type="Texture2D" uid="uid://b7obpvrb3d6hh" path="res://Assets/horror-assets/background-transition.png" id="5_f0p21"]
+[ext_resource type="PackedScene" path="res://Scenes/signs.tscn" id="6_0v415"]
 [ext_resource type="PackedScene" uid="uid://b37f1xasmidg" path="res://Scenes/EVILFISH.tscn" id="6_f0p21"]
 [ext_resource type="PackedScene" uid="uid://cbc18oxta5lms" path="res://Scenes/spoopy-player.tscn" id="6_lf0fy"]
 [ext_resource type="AudioStream" uid="uid://b4bfvrtsgscx2" path="res://Assets/reannhorror.mp3" id="9_mpcq0"]
@@ -156,8 +157,13 @@ texture = ExtResource("4_acc1b")
 position = Vector2(-1438, -1577)
 
 [node name="Spoopy Platform" parent="horror-stuff" unique_id=1726647034 instance=ExtResource("1_hjiud")]
-position = Vector2(1392, 1948)
+position = Vector2(1383.0001, 2037)
 scale = Vector2(-8.108945, 4.719071)
+
+[node name="Signs" parent="horror-stuff/Spoopy Platform" unique_id=856491194 instance=ExtResource("6_0v415")]
+position = Vector2(130.10326, -140.91757)
+rotation = 3.1415927
+scale = Vector2(0.16648278, -0.34201652)
 
 [node name="Spoopy Platform2" parent="horror-stuff" unique_id=577728664 instance=ExtResource("1_hjiud")]
 position = Vector2(2017.0001, 2251)
@@ -196,7 +202,7 @@ position = Vector2(108, 2077)
 scale = Vector2(-3.5679357, 4.719071)
 
 [node name="Spoopy Platform8" parent="horror-stuff" unique_id=952412203 instance=ExtResource("1_hjiud")]
-position = Vector2(2201, 1507)
+position = Vector2(2201, 1475)
 scale = Vector2(-8.108945, 4.719071)
 
 [node name="Spoopy Platform9" parent="horror-stuff" unique_id=1012522577 instance=ExtResource("1_hjiud")]
@@ -204,7 +210,7 @@ position = Vector2(2488, 2047)
 scale = Vector2(-8.108945, 4.719071)
 
 [node name="Spoopy Platform10" parent="horror-stuff" unique_id=1893160909 instance=ExtResource("1_hjiud")]
-position = Vector2(277, 1514.0001)
+position = Vector2(270, 1455)
 scale = Vector2(-3.5679357, 4.719071)
 
 [node name="Spoopy Platform14" parent="horror-stuff" unique_id=1674760862 instance=ExtResource("1_hjiud")]
@@ -241,7 +247,7 @@ scale = Vector2(-8.108945, 4.719071)
 
 [node name="Spoopy Platform22" parent="horror-stuff" unique_id=1177919615 instance=ExtResource("1_hjiud")]
 position = Vector2(450, 2239)
-scale = Vector2(-3.5679357, 4.719071)
+scale = Vector2(-8.058197, 4.4167714)
 
 [node name="fish" parent="." unique_id=398022750 instance=ExtResource("6_f0p21")]
 position = Vector2(-714.00006, 30)
@@ -272,7 +278,7 @@ position = Vector2(352.99982, 1198.9999)
 scale = Vector2(5, 5)
 
 [node name="can-part" parent="." unique_id=1116749896 instance=ExtResource("2_h8x8b")]
-position = Vector2(-1087, 1073)
+position = Vector2(949, 1334)
 scale = Vector2(1.5, 1.5)
 
 [node name="Node2D" type="StaticBody2D" parent="." unique_id=1277268382]
@@ -287,3 +293,7 @@ shape = SubResource("RectangleShape2D_mpcq0")
 
 [node name="FirstAudio" type="AudioStreamPlayer2D" parent="." unique_id=1943718721 groups=["sound"]]
 stream = ExtResource("9_mpcq0")
+
+[node name="fish7" parent="." unique_id=1450693505 instance=ExtResource("6_f0p21")]
+position = Vector2(-1541.0001, 1283)
+scale = Vector2(5, 5)
