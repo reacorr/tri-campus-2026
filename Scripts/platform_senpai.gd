@@ -3,6 +3,8 @@ extends CharacterBody2D
 @onready var interact_label = $"Interact Label"
 @onready var interaction_zone = $"Character Detection Zone"
 
+var sounds : Array[Node]
+
 var romance_dialogue = {
 	"start": {
 		"text": "H-Hi there... I'm platform-senpai...~",
@@ -37,6 +39,9 @@ var romance_dialogue = {
 
 func _input(event):
 	if event.is_action_pressed("interact"):
+		for i in sounds:
+			if i.name == "Audio2":
+				i.play()
 		if interact_label.visible:
 			DialogueManager.start_conversation(romance_dialogue)
 			interact_label.hide()
@@ -49,6 +54,11 @@ func _ready():
 	#interaction_zone.body_entered.connect(_on_character_detection_zone_body_entered)
 	#interaction_zone.body_exited.connect(_on_character_detection_zone_body_exited)
 	interact_label.hide()
+	
+	sounds = get_tree().get_nodes_in_group("sound")
+	for i in sounds:
+		if i.name == "Audio1":
+			i.play()
 	
 	var tween = create_tween().set_loops()
 	tween.tween_property(interact_label, "position:y", interact_label.position.y - 5, 0.6)
