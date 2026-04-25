@@ -9,6 +9,7 @@
 [ext_resource type="PackedScene" uid="uid://bl2t0t3cnhun7" path="res://Scenes/equipped-fedora.tscn" id="5_j84td"]
 [ext_resource type="PackedScene" uid="uid://osnac8d7vsor" path="res://Scenes/bodypillow-pickup.tscn" id="6_j84td"]
 [ext_resource type="PackedScene" uid="uid://dr8afkd7qqn5l" path="res://Scenes/equipped-body-pillow.tscn" id="6_t77uf"]
+[ext_resource type="PackedScene" uid="uid://b5mtg52sbkwmh" path="res://Scenes/platform_senpai.tscn" id="10_aqejk"]
 
 [node name="Level 3" type="Node2D" unique_id=200197903]
 
@@ -19,60 +20,8 @@ offset_right = 1377.3333
 offset_bottom = 784.0
 texture = ExtResource("1_nfp42")
 
-[node name="Cat" parent="." unique_id=1941018755 instance=ExtResource("3_oopfi")]
+[node name="Cat" parent="." unique_id=1941018755 groups=["player"] instance=ExtResource("3_oopfi")]
 position = Vector2(80, 66)
-
-[node name="StaticBody2D" parent="." unique_id=1775967015 instance=ExtResource("2_4ph04")]
-position = Vector2(112, 116)
-scale = Vector2(2, 2)
-
-[node name="StaticBody2D2" parent="." unique_id=528571111 instance=ExtResource("2_4ph04")]
-position = Vector2(240, 116)
-scale = Vector2(2, 2)
-
-[node name="StaticBody2D3" parent="." unique_id=1516927717 instance=ExtResource("2_4ph04")]
-position = Vector2(368, 116)
-scale = Vector2(2, 2)
-
-[node name="StaticBody2D4" parent="." unique_id=972971103 instance=ExtResource("2_4ph04")]
-position = Vector2(526, 206)
-scale = Vector2(2, 2)
-
-[node name="StaticBody2D5" parent="." unique_id=316606749 instance=ExtResource("2_4ph04")]
-position = Vector2(386, 260)
-scale = Vector2(2, 2)
-
-[node name="StaticBody2D6" parent="." unique_id=1960481267 instance=ExtResource("2_4ph04")]
-position = Vector2(262, 338)
-scale = Vector2(2, 2)
-
-[node name="StaticBody2D7" parent="." unique_id=1443639642 instance=ExtResource("2_4ph04")]
-position = Vector2(94, 257)
-scale = Vector2(2, 2)
-
-[node name="StaticBody2D8" parent="." unique_id=1504276880 instance=ExtResource("2_4ph04")]
-position = Vector2(113, 428)
-scale = Vector2(2, 2)
-
-[node name="StaticBody2D9" parent="." unique_id=564330776 instance=ExtResource("2_4ph04")]
-position = Vector2(-16, 116)
-scale = Vector2(2, 2)
-
-[node name="StaticBody2D10" parent="." unique_id=833642168 instance=ExtResource("2_4ph04")]
-position = Vector2(260, 613)
-scale = Vector2(2, 2)
-
-[node name="StaticBody2D11" parent="." unique_id=689366077 instance=ExtResource("2_4ph04")]
-position = Vector2(388, 613)
-scale = Vector2(2, 2)
-
-[node name="StaticBody2D12" parent="." unique_id=617859346 instance=ExtResource("2_4ph04")]
-position = Vector2(516, 613)
-scale = Vector2(2, 2)
-
-[node name="StaticBody2D13" parent="." unique_id=1068323044 instance=ExtResource("2_4ph04")]
-position = Vector2(644, 613)
-scale = Vector2(2, 2)
 
 [node name="Pickup Item" parent="." unique_id=390458592 instance=ExtResource("4_4ph04")]
 position = Vector2(526, 167)
@@ -83,5 +32,62 @@ position = Vector2(382, 220)
 accessory_to_give = ExtResource("5_j84td")
 
 [node name="Pickup Item3" parent="." unique_id=1790388067 instance=ExtResource("6_j84td")]
-position = Vector2(90, 208)
+position = Vector2(258, 283)
 accessory_to_give = ExtResource("6_t77uf")
+
+[node name="Platforms" type="Node2D" parent="." unique_id=1349929636]
+
+[node name="StaticBody2D" parent="Platforms" unique_id=1775967015 instance=ExtResource("2_4ph04")]
+position = Vector2(112, 116)
+scale = Vector2(2, 2)
+
+[node name="StaticBody2D2" parent="Platforms" unique_id=528571111 instance=ExtResource("2_4ph04")]
+position = Vector2(240, 116)
+scale = Vector2(2, 2)
+
+[node name="StaticBody2D3" parent="Platforms" unique_id=1516927717 instance=ExtResource("2_4ph04")]
+position = Vector2(368, 116)
+scale = Vector2(2, 2)
+
+[node name="StaticBody2D4" parent="Platforms" unique_id=972971103 instance=ExtResource("2_4ph04")]
+position = Vector2(526, 206)
+scale = Vector2(2, 2)
+
+[node name="StaticBody2D5" parent="Platforms" unique_id=316606749 instance=ExtResource("2_4ph04")]
+position = Vector2(386, 260)
+scale = Vector2(2, 2)
+
+[node name="StaticBody2D6" parent="Platforms" unique_id=1960481267 instance=ExtResource("2_4ph04")]
+position = Vector2(262, 338)
+scale = Vector2(2, 2)
+
+[node name="StaticBody2D7" parent="Platforms" unique_id=1443639642 instance=ExtResource("2_4ph04")]
+position = Vector2(94, 257)
+scale = Vector2(2, 2)
+
+[node name="StaticBody2D8" parent="Platforms" unique_id=1504276880 instance=ExtResource("2_4ph04")]
+position = Vector2(113, 428)
+scale = Vector2(2, 2)
+
+[node name="StaticBody2D9" parent="Platforms" unique_id=564330776 instance=ExtResource("2_4ph04")]
+position = Vector2(-16, 116)
+scale = Vector2(2, 2)
+
+[node name="StaticBody2D10" parent="Platforms" unique_id=833642168 instance=ExtResource("2_4ph04")]
+position = Vector2(260, 613)
+scale = Vector2(2, 2)
+
+[node name="StaticBody2D11" parent="Platforms" unique_id=689366077 instance=ExtResource("2_4ph04")]
+position = Vector2(388, 613)
+scale = Vector2(2, 2)
+
+[node name="StaticBody2D12" parent="Platforms" unique_id=617859346 instance=ExtResource("2_4ph04")]
+position = Vector2(516, 613)
+scale = Vector2(2, 2)
+
+[node name="StaticBody2D13" parent="Platforms" unique_id=1068323044 instance=ExtResource("2_4ph04")]
+position = Vector2(644, 613)
+scale = Vector2(2, 2)
+
+[node name="Platform Senpai" parent="." unique_id=1160025038 instance=ExtResource("10_aqejk")]
+position = Vector2(666, 568)

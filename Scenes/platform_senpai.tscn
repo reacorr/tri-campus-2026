@@ -1,0 +1,87 @@
+[gd_scene format=3 uid="uid://b5mtg52sbkwmh"]
+
+[ext_resource type="Script" uid="uid://d4ftwkhfbq83k" path="res://Scripts/platform_senpai.gd" id="1_lwk2m"]
+[ext_resource type="Texture2D" uid="uid://s0q1koccoj81" path="res://Assets/platform_senpai.png" id="1_te6kw"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_lwk2m"]
+atlas = ExtResource("1_te6kw")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_m4513"]
+atlas = ExtResource("1_te6kw")
+region = Rect2(64, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ncijj"]
+atlas = ExtResource("1_te6kw")
+region = Rect2(128, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_7m8mj"]
+atlas = ExtResource("1_te6kw")
+region = Rect2(192, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_t3muf"]
+atlas = ExtResource("1_te6kw")
+region = Rect2(256, 0, 64, 64)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_0eyfj"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_lwk2m")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_m4513")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ncijj")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_7m8mj")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_t3muf")
+}],
+"loop": true,
+"name": &"idle",
+"speed": 6.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_lcrdj"]
+size = Vector2(36, 62)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_te6kw"]
+size = Vector2(87, 63)
+
+[sub_resource type="LabelSettings" id="LabelSettings_lwk2m"]
+font_size = 12
+shadow_color = Color(0, 0, 0, 1)
+
+[node name="Platform Senpai" type="CharacterBody2D" unique_id=1160025038]
+script = ExtResource("1_lwk2m")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=193462844]
+texture_filter = 1
+sprite_frames = SubResource("SpriteFrames_0eyfj")
+animation = &"idle"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=644715146]
+position = Vector2(2, 1)
+shape = SubResource("RectangleShape2D_lcrdj")
+
+[node name="Character Detection Zone" type="Area2D" parent="." unique_id=601942862]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Character Detection Zone" unique_id=1547950665]
+position = Vector2(-0.5, 0.5)
+shape = SubResource("RectangleShape2D_te6kw")
+
+[node name="Interact Label" type="Label" parent="." unique_id=2143545790]
+texture_filter = 1
+offset_left = -30.0
+offset_top = -53.0
+offset_right = 49.0
+offset_bottom = -30.0
+text = "[E] To Talk"
+label_settings = SubResource("LabelSettings_lwk2m")
+
+[connection signal="body_entered" from="Character Detection Zone" to="." method="_on_character_detection_zone_body_entered"]
+[connection signal="body_exited" from="Character Detection Zone" to="." method="_on_character_detection_zone_body_exited"]
