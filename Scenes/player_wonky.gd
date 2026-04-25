@@ -65,6 +65,6 @@ func _physics_process(delta: float) -> void:
 				
 	if position.x > 363:
 		if not get_tree().get_first_node_in_group("can_opener").is_visible():
-			print("yippee!")
+			get_tree().change_scene_to_file("res://Scenes/level_2.tscn")
 
 	move_and_slide()
