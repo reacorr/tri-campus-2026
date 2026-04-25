@@ -188,7 +188,6 @@ parameters/looping = false
 
 [node name="SecondSound" type="AudioStreamPlayer2D" parent="." unique_id=803145370 groups=["sound"]]
 stream = ExtResource("12_cpkqv")
-volume_db = -29.454
 
 [connection signal="body_entered" from="bottom wall" to="bottom wall" method="_on_body_entered"]
 [connection signal="body_entered" from="top wall" to="top wall" method="_on_body_entered"]

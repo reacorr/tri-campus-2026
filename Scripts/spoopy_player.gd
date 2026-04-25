@@ -7,6 +7,8 @@ const JUMP_COOLDOWN = 0.3
 var current_jump_period = 0
 
 var sounds : Array[Node]
+var freeze_period = 30
+var current_time = 0
 
 func _ready():
 	$AnimatedSprite2D.play("idle-spoopy")
@@ -17,6 +19,7 @@ func _ready():
 			i.play()
 
 func _physics_process(delta: float) -> void:
+	current_time += delta
 	if current_jump_period:
 		current_jump_period -= delta
 	# Add the gravity.
@@ -46,5 +49,6 @@ func _physics_process(delta: float) -> void:
 		velocity.x = move_toward(velocity.x, 0, SPEED)
 		if not jumping:
 			$AnimatedSprite2D.play("idle-spoopy")
-
+	if current_time < freeze_period:
+		velocity = Vector2(0,1000)
 	move_and_slide()

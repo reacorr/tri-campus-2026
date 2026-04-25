@@ -11,6 +11,9 @@ var sounds : Array[Node]
 
 var has_played_second_audio = false
 
+var freeze_period = 20
+var current_time = 0
+
 func _ready():
 	$AnimatedSprite2D.play("idle")
 	sounds = get_tree().get_nodes_in_group("sound")
@@ -21,6 +24,8 @@ func _ready():
 	$Camera2D.zoom = Vector2(3, 3) 
 
 func _physics_process(delta: float) -> void:
+	current_time += delta
+	
 	if position.x > 40 or gravity_scale == -1:
 		if not has_played_second_audio:
 			has_played_second_audio = true
@@ -66,5 +71,6 @@ func _physics_process(delta: float) -> void:
 	if position.x > 363:
 		if not get_tree().get_first_node_in_group("can_opener").is_visible():
 			get_tree().change_scene_to_file("res://Scenes/level_2.tscn")
-
+	if current_time < freeze_period:
+		velocity = Vector2(0,100)
 	move_and_slide()

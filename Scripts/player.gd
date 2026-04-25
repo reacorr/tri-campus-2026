@@ -6,11 +6,15 @@ var jumping = false
 const JUMP_COOLDOWN = 0.3
 var current_jump_period = 0
 
+var freeze_period = 20
+var current_time = 0
+
 func _ready():
 	$Pivot/AnimatedSprite2D.play("idle")
 	$Camera2D.zoom = Vector2(3, 3) 
 
 func _physics_process(delta: float) -> void:
+	current_time += delta
 	if current_jump_period:
 		current_jump_period -= delta
 	# Add the gravity.
@@ -42,7 +46,8 @@ func _physics_process(delta: float) -> void:
 		velocity.x = move_toward(velocity.x, 0, SPEED)
 		if not jumping:
 			$Pivot/AnimatedSprite2D.play("idle")
-
+	if current_time < freeze_period:
+		velocity = Vector2(0,100)
 	move_and_slide()
 
 # This is for level 3! Equipping items

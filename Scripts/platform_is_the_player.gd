@@ -7,6 +7,8 @@ const JUMP_COOLDOWN = 0.3
 var current_jump_period = 0
 
 var sounds : Array[Node]
+var freeze_period = 20
+var current_time = 0
 
 func _ready():
 	$Camera2D.zoom = Vector2(1, 1) 
@@ -16,6 +18,7 @@ func _ready():
 			i.play()
 
 func _physics_process(delta: float) -> void:
+	current_time += delta
 	if current_jump_period:
 		current_jump_period -= delta
 	# Add the gravity.
@@ -40,7 +43,8 @@ func _physics_process(delta: float) -> void:
 	else:
 		velocity.x = move_toward(velocity.x, 0, SPEED)
 
-
+	if current_time < freeze_period:
+		velocity = Vector2(0,100)
 	move_and_slide()
 
 func respawn_player():
