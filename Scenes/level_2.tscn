@@ -5,13 +5,16 @@
 [ext_resource type="PackedScene" uid="uid://cckjavee4t5e6" path="res://Scenes/player_platform,.tscn" id="2_12fag"]
 [ext_resource type="PackedScene" uid="uid://dafjlc8x04w3l" path="res://Scenes/platform_is_the_player.tscn" id="3_1q6tm"]
 [ext_resource type="Script" uid="uid://bb0rmbvyjma4i" path="res://Scripts/floor.gd" id="5_v36qu"]
-[ext_resource type="PackedScene" uid="uid://d3blwew6fpb5b" path="res://Scenes/platform.tscn" id="6_cggpd"]
+[ext_resource type="Script" uid="uid://c2ui6i57dcmfg" path="res://Scripts/transition-to-22.gd" id="7_055b2"]
 
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_v36qu"]
 shader = ExtResource("1_1q6tm")
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_1q6tm"]
 size = Vector2(64.48642, 20)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_cggpd"]
+size = Vector2(2407, 120)
 
 [node name="Level2" type="Node2D" unique_id=1178323142]
 
@@ -122,10 +125,31 @@ offset_right = 906.0
 offset_bottom = 2041.0
 texture = ExtResource("1_v3rpw")
 
+[node name="TextureRect10" type="TextureRect" parent="backgrounds" unique_id=1198761247]
+texture_filter = 1
+texture_repeat = 2
+material = SubResource("ShaderMaterial_v36qu")
+offset_left = -2713.0
+offset_top = -422.0
+offset_right = -1503.0
+offset_bottom = 196.0
+texture = ExtResource("1_v3rpw")
+
+[node name="TextureRect5" type="TextureRect" parent="backgrounds/TextureRect10" unique_id=757439316]
+texture_filter = 1
+texture_repeat = 2
+material = SubResource("ShaderMaterial_v36qu")
+layout_mode = 0
+offset_left = 3.0
+offset_top = 616.0
+offset_right = 1213.0
+offset_bottom = 1234.0
+texture = ExtResource("1_v3rpw")
+
 [node name="Node2D" parent="." unique_id=55603891 instance=ExtResource("3_1q6tm")]
-position = Vector2(-1329, 151.00003)
+position = Vector2(-1393.9999, 165.00002)
 rotation = 1.5703416
-scale = Vector2(2, 2.278)
+scale = Vector2(1.5, 1.709)
 
 [node name="floor" type="Area2D" parent="." unique_id=719342336]
 position = Vector2(-1161, 305)
@@ -142,32 +166,19 @@ position = Vector2(-1054, 119)
 rotation = -2.1508374
 
 [node name="Player Platform" parent="platforms" unique_id=389360996 instance=ExtResource("2_12fag")]
-position = Vector2(33.931534, -301.75928)
+position = Vector2(74.25686, -357.8295)
 rotation = 0.5756297
 scale = Vector2(1.5834507, -1.633703)
 
-[node name="Player Platform2" parent="platforms" unique_id=739558325 instance=ExtResource("2_12fag")]
-position = Vector2(-1.6074977, -201.90446)
-rotation = 1.2879398
-scale = Vector2(0.99999994, 0.99999994)
-
 [node name="Player Platform3" parent="platforms" unique_id=1890745001 instance=ExtResource("2_12fag")]
-position = Vector2(2.4271927, -113.18175)
+position = Vector2(10.821629, -138.7656)
 rotation = 0.5692687
 
 [node name="Player Platform4" parent="platforms" unique_id=1703261524 instance=ExtResource("2_12fag")]
-position = Vector2(4.3557615, -10.296959)
-
-[node name="Player Platform5" parent="platforms" unique_id=534836664 instance=ExtResource("2_12fag")]
-position = Vector2(-143.41904, 240.77994)
-rotation = 2.1505964
+position = Vector2(37.380127, 26.883558)
 
 [node name="Player Platform6" parent="platforms" unique_id=1851734568 instance=ExtResource("2_12fag")]
-position = Vector2(-92.7093, 165.21194)
-rotation = 2.1508374
-
-[node name="Player Platform7" parent="platforms" unique_id=1108321673 instance=ExtResource("2_12fag")]
-position = Vector2(-34.874794, 78.77023)
+position = Vector2(-204.27292, 87.330246)
 rotation = 2.1508374
 
 [node name="Player Platform8" parent="platforms" unique_id=572257353 instance=ExtResource("2_12fag")]
@@ -176,31 +187,41 @@ rotation = -2.5132742
 scale = Vector2(2.922099, 3.110214)
 
 [node name="Player Platform9" parent="platforms" unique_id=2055131894 instance=ExtResource("2_12fag")]
-position = Vector2(-527.5452, 695.6558)
-rotation = 2.1508374
+position = Vector2(-561.1463, 655.7063)
+rotation = -0.3693285
 scale = Vector2(3, 3)
 
-[node name="StaticBody2D" parent="platforms" unique_id=1775967015 instance=ExtResource("6_cggpd")]
-position = Vector2(-557.05164, 682.30023)
-rotation = 2.1508374
-scale = Vector2(3.091682, 3.4745946)
-
 [node name="Player Platform10" parent="platforms" unique_id=262888008 instance=ExtResource("2_12fag")]
-position = Vector2(-159.89218, 331.60745)
+position = Vector2(-186.30981, 253.32523)
 rotation = 3.1415927
 
 [node name="Player Platform11" parent="platforms" unique_id=1932963613 instance=ExtResource("2_12fag")]
-position = Vector2(-163.5303, 432.04034)
+position = Vector2(-215.27477, 412.48248)
 rotation = 0.5235988
 
 [node name="Player Platform12" parent="platforms" unique_id=1576779368 instance=ExtResource("2_12fag")]
-position = Vector2(-154.96762, 532.09875)
+position = Vector2(-209.85555, 500.91678)
 rotation = 0.5235988
 
 [node name="Player Platform13" parent="platforms" unique_id=1105445194 instance=ExtResource("2_12fag")]
 position = Vector2(-318.1087, 594.9712)
 rotation = -5.2707953
 scale = Vector2(2.922099, 3.110214)
+
+[node name="Player Platform14" parent="platforms" unique_id=1929034219 instance=ExtResource("2_12fag")]
+position = Vector2(340.57993, 102.407455)
+rotation = 5.274789
+scale = Vector2(4.9604006, 5.1589584)
+
+[node name="Player Platform15" parent="platforms" unique_id=148435830 instance=ExtResource("2_12fag")]
+position = Vector2(197.79636, 318.49738)
+rotation = 5.274789
+scale = Vector2(4.9604006, 5.1589584)
+
+[node name="Player Platform16" parent="platforms" unique_id=451007433 instance=ExtResource("2_12fag")]
+position = Vector2(57.550873, 539.8369)
+rotation = 5.274789
+scale = Vector2(4.9604006, 5.1589584)
 
 [node name="floor2" type="Area2D" parent="." unique_id=911071174]
 position = Vector2(-1444.9999, -362)
@@ -213,5 +234,14 @@ position = Vector2(9.387971, -55.3262)
 scale = Vector2(1, 0.9999998)
 shape = SubResource("RectangleShape2D_1q6tm")
 
+[node name="Area2D" type="Area2D" parent="." unique_id=1616156151]
+position = Vector2(814, 1805)
+script = ExtResource("7_055b2")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=708327098]
+position = Vector2(90.5, -68)
+shape = SubResource("RectangleShape2D_cggpd")
+
 [connection signal="body_entered" from="floor" to="floor" method="_on_body_entered"]
 [connection signal="body_entered" from="floor2" to="floor2" method="_on_body_entered"]
+[connection signal="body_entered" from="Area2D" to="Area2D" method="_on_body_entered"]

@@ -1,5 +1,6 @@
 [gd_scene format=3 uid="uid://dvcuc2xokhtal"]
 
+[ext_resource type="Script" uid="uid://b4rbu1kq8676p" path="res://Scripts/jumpscare-node.gd" id="1_furvr"]
 [ext_resource type="Texture2D" uid="uid://5e0jvlapf0u" path="res://Assets/horror-assets/evil-catto-jumpscare.png" id="1_s623n"]
 [ext_resource type="Script" uid="uid://dulvk7trkswr7" path="res://Scripts/jumpscare.gd" id="1_xq14c"]
 
@@ -53,9 +54,14 @@ animations = [{
 "speed": 5.0
 }]
 
-[node name="Node2D" type="Node2D" unique_id=1793453127]
-script = ExtResource("1_xq14c")
+[node name="jumpscare" type="Node2D" unique_id=1793453127]
+script = ExtResource("1_furvr")
 
 [node name="AnimatedSprite2D2" type="AnimatedSprite2D" parent="." unique_id=1358921117]
 texture_filter = 1
+position = Vector2(572.5, 322.00003)
+scale = Vector2(35.96875, 20.187502)
 sprite_frames = SubResource("SpriteFrames_xq14c")
+script = ExtResource("1_xq14c")
+
+[connection signal="animation_finished" from="AnimatedSprite2D2" to="AnimatedSprite2D2" method="_on_animation_finished"]

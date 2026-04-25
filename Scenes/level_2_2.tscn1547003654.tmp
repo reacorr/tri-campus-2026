@@ -1,0 +1,200 @@
+[gd_scene format=3 uid="uid://25uqrly7dow6"]
+
+[ext_resource type="PackedScene" uid="uid://bjuie41egkavx" path="res://Scenes/spoopy_platform.tscn" id="1_hjiud"]
+[ext_resource type="PackedScene" uid="uid://bbpd2xifompuf" path="res://Scenes/green-arm.tscn" id="2_h8x8b"]
+[ext_resource type="Shader" uid="uid://c1hvyvjj2gbmv" path="res://Scenes/sky.gdshader" id="3_xg6ww"]
+[ext_resource type="Texture2D" uid="uid://fv5ma6ag5cep" path="res://Assets/horror-assets/background-main.png" id="4_lf0fy"]
+[ext_resource type="Texture2D" uid="uid://b7obpvrb3d6hh" path="res://Assets/horror-assets/background-transition.png" id="5_f0p21"]
+[ext_resource type="PackedScene" uid="uid://b37f1xasmidg" path="res://Scenes/EVILFISH.tscn" id="6_f0p21"]
+[ext_resource type="PackedScene" uid="uid://cbc18oxta5lms" path="res://Scenes/spoopy-player.tscn" id="6_lf0fy"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_mpcq0"]
+shader = ExtResource("3_xg6ww")
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_acc1b"]
+shader = ExtResource("3_xg6ww")
+
+[node name="level_2-2" type="Node2D" unique_id=782354365]
+
+[node name="backgrounds" type="Node2D" parent="." unique_id=1195651720]
+position = Vector2(-277, -1719)
+
+[node name="transition-spoopy2" type="TextureRect" parent="backgrounds" unique_id=139178319]
+texture_filter = 1
+texture_repeat = 2
+material = SubResource("ShaderMaterial_mpcq0")
+offset_left = -1521.0
+offset_top = 810.0
+offset_right = 291.0
+offset_bottom = 1942.0
+texture = ExtResource("5_f0p21")
+metadata/_edit_use_anchors_ = true
+
+[node name="spoopy" type="TextureRect" parent="backgrounds" unique_id=1407097259]
+texture_filter = 1
+texture_repeat = 2
+material = SubResource("ShaderMaterial_acc1b")
+offset_left = 291.0
+offset_top = 1937.0
+offset_right = 531.1287
+offset_bottom = 2107.5078
+scale = Vector2(5.288244, 7.616862)
+texture = ExtResource("4_lf0fy")
+metadata/_edit_use_anchors_ = true
+
+[node name="transition-spoopy" type="TextureRect" parent="backgrounds" unique_id=336962666]
+texture_filter = 1
+texture_repeat = 2
+material = SubResource("ShaderMaterial_mpcq0")
+offset_left = 289.0
+offset_top = 811.0
+offset_right = 2101.0
+offset_bottom = 1943.0
+texture = ExtResource("5_f0p21")
+metadata/_edit_use_anchors_ = true
+
+[node name="spoopy2" type="TextureRect" parent="backgrounds" unique_id=353079666]
+texture_filter = 1
+texture_repeat = 2
+material = SubResource("ShaderMaterial_acc1b")
+offset_left = -1513.9999
+offset_top = 1921.0
+offset_right = -1273.8711
+offset_bottom = 2091.5078
+scale = Vector2(7.5168004, 8.4864)
+texture = ExtResource("4_lf0fy")
+metadata/_edit_use_anchors_ = true
+
+[node name="spoopy3" type="TextureRect" parent="backgrounds" unique_id=1195308790]
+texture_filter = 1
+texture_repeat = 2
+material = SubResource("ShaderMaterial_acc1b")
+offset_left = 1560.0001
+offset_top = 1944.0
+offset_right = 1800.1289
+offset_bottom = 2114.5078
+scale = Vector2(5.288244, 7.616862)
+texture = ExtResource("4_lf0fy")
+metadata/_edit_use_anchors_ = true
+
+[node name="horror-stuff" type="Node2D" parent="." unique_id=447187339]
+position = Vector2(-1438, -1577)
+
+[node name="Spoopy Platform" parent="horror-stuff" unique_id=1726647034 instance=ExtResource("1_hjiud")]
+position = Vector2(1392, 1948)
+scale = Vector2(-8.108945, 4.719071)
+
+[node name="can-part" parent="horror-stuff" unique_id=1116749896 instance=ExtResource("2_h8x8b")]
+position = Vector2(351, 2650)
+
+[node name="Spoopy Platform2" parent="horror-stuff" unique_id=577728664 instance=ExtResource("1_hjiud")]
+position = Vector2(2017.0001, 2251)
+scale = Vector2(-3.5679357, 4.719071)
+
+[node name="Spoopy Platform3" parent="horror-stuff" unique_id=1348479386 instance=ExtResource("1_hjiud")]
+position = Vector2(117, 3237)
+scale = Vector2(22.725117, 45.398643)
+
+[node name="Spoopy Platform4" parent="horror-stuff" unique_id=1304199365 instance=ExtResource("1_hjiud")]
+position = Vector2(1471, 3215)
+scale = Vector2(22.725117, 45.398643)
+
+[node name="Spoopy Platform5" parent="horror-stuff" unique_id=2130982997 instance=ExtResource("1_hjiud")]
+position = Vector2(2837.0002, 3210)
+scale = Vector2(22.725117, 45.398643)
+
+[node name="Spoopy Platform11" parent="horror-stuff" unique_id=690225000 instance=ExtResource("1_hjiud")]
+position = Vector2(117, 3237)
+scale = Vector2(22.725117, 45.398643)
+
+[node name="Spoopy Platform12" parent="horror-stuff" unique_id=1737326389 instance=ExtResource("1_hjiud")]
+position = Vector2(1471, 3215)
+scale = Vector2(22.725117, 45.398643)
+
+[node name="Spoopy Platform13" parent="horror-stuff" unique_id=1899551807 instance=ExtResource("1_hjiud")]
+position = Vector2(2837.0002, 3210)
+scale = Vector2(22.725117, 45.398643)
+
+[node name="Spoopy Platform6" parent="horror-stuff" unique_id=782405014 instance=ExtResource("1_hjiud")]
+position = Vector2(718, 1735)
+scale = Vector2(-10.561085, 4.719071)
+
+[node name="Spoopy Platform7" parent="horror-stuff" unique_id=1640491687 instance=ExtResource("1_hjiud")]
+position = Vector2(108, 2077)
+scale = Vector2(-3.5679357, 4.719071)
+
+[node name="Spoopy Platform8" parent="horror-stuff" unique_id=952412203 instance=ExtResource("1_hjiud")]
+position = Vector2(2201, 1507)
+scale = Vector2(-8.108945, 4.719071)
+
+[node name="Spoopy Platform9" parent="horror-stuff" unique_id=1012522577 instance=ExtResource("1_hjiud")]
+position = Vector2(2488, 2047)
+scale = Vector2(-8.108945, 4.719071)
+
+[node name="Spoopy Platform10" parent="horror-stuff" unique_id=1893160909 instance=ExtResource("1_hjiud")]
+position = Vector2(277, 1514.0001)
+scale = Vector2(-3.5679357, 4.719071)
+
+[node name="Spoopy Platform14" parent="horror-stuff" unique_id=1674760862 instance=ExtResource("1_hjiud")]
+position = Vector2(907.0001, 2389)
+scale = Vector2(-8.108945, 4.719071)
+
+[node name="Spoopy Platform15" parent="horror-stuff" unique_id=527208490 instance=ExtResource("1_hjiud")]
+position = Vector2(1392.0001, 2725)
+scale = Vector2(-8.108945, 4.719071)
+
+[node name="Spoopy Platform16" parent="horror-stuff" unique_id=1151968385 instance=ExtResource("1_hjiud")]
+position = Vector2(2765, 2708)
+scale = Vector2(-3.5679357, 4.719071)
+
+[node name="Spoopy Platform17" parent="horror-stuff" unique_id=1356375558 instance=ExtResource("1_hjiud")]
+position = Vector2(347, 2728)
+scale = Vector2(-3.5679357, 4.719071)
+
+[node name="Spoopy Platform18" parent="horror-stuff" unique_id=1609933950 instance=ExtResource("1_hjiud")]
+position = Vector2(1834, 1719)
+scale = Vector2(-3.5679357, 4.719071)
+
+[node name="Spoopy Platform19" parent="horror-stuff" unique_id=390707885 instance=ExtResource("1_hjiud")]
+position = Vector2(1848, 2924.0002)
+scale = Vector2(-3.5679357, 4.719071)
+
+[node name="Spoopy Platform20" parent="horror-stuff" unique_id=435002114 instance=ExtResource("1_hjiud")]
+position = Vector2(665.0001, 2917)
+scale = Vector2(-3.5679357, 4.719071)
+
+[node name="Spoopy Platform21" parent="horror-stuff" unique_id=373931820 instance=ExtResource("1_hjiud")]
+position = Vector2(2359, 2551)
+scale = Vector2(-8.108945, 4.719071)
+
+[node name="Spoopy Platform22" parent="horror-stuff" unique_id=1177919615 instance=ExtResource("1_hjiud")]
+position = Vector2(450, 2239)
+scale = Vector2(-3.5679357, 4.719071)
+
+[node name="fish" parent="." unique_id=398022750 instance=ExtResource("6_f0p21")]
+position = Vector2(-714.00006, 30)
+scale = Vector2(5, 5)
+
+[node name="Cat" parent="." unique_id=87760306 instance=ExtResource("6_lf0fy")]
+position = Vector2(-1108, -760)
+scale = Vector2(3, 3)
+
+[node name="fish2" parent="." unique_id=1124255507 instance=ExtResource("6_f0p21")]
+position = Vector2(1123.9998, 330.99997)
+scale = Vector2(5, 5)
+
+[node name="fish3" parent="." unique_id=985096783 instance=ExtResource("6_f0p21")]
+position = Vector2(-997, 534)
+scale = Vector2(5, 5)
+
+[node name="fish4" parent="." unique_id=1895574867 instance=ExtResource("6_f0p21")]
+position = Vector2(-807.9998, 1188)
+scale = Vector2(5, 5)
+
+[node name="fish5" parent="." unique_id=1224211822 instance=ExtResource("6_f0p21")]
+position = Vector2(1327.9998, 992.99994)
+scale = Vector2(5, 5)
+
+[node name="fish6" parent="." unique_id=908170399 instance=ExtResource("6_f0p21")]
+position = Vector2(352.99982, 1198.9999)
+scale = Vector2(5, 5)
