@@ -1,0 +1,9 @@
+[gd_scene format=3 uid="uid://dgn2d6d8xnu1l"]
+
+[ext_resource type="Texture2D" uid="uid://bo343o0fk8vvu" path="res://Assets/Signs.png" id="1_4vt6q"]
+
+[node name="Signs" type="Sprite2D" unique_id=856491194]
+texture_filter = 1
+scale = Vector2(0.5, 0.5)
+texture = ExtResource("1_4vt6q")
+hframes = 6

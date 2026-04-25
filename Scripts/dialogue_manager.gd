@@ -54,4 +54,4 @@ func _on_choice_selected(target):
 func finish_game():
 	print("Game Over")
 	hide()
-	get_tree().change_scene_to_file("res://Scenes/test-level.tscn")
+	get_tree().change_scene_to_file("res://Scenes/final_scene.tscn")
