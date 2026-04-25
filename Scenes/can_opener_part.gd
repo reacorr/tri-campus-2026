@@ -12,3 +12,5 @@ func _physics_process(delta: float) -> void:
 		#$Sprite2D.visible = false
 		$CollisionPolygon2D.disabled = true
 		print("collided")
+		#go to jumpscare
+		get_tree().change_scene_to_file("res://Scenes/jumpscare.tscn")
