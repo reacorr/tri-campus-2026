@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://bjfg88opbok02"
+path="res://.godot/imported/kaitlin level1 part 2.mp3-16fedb5168bfffbd3c08ec8cbda52f72.mp3str"
+
+[deps]
+
+source_file="res://Assets/kaitlin level1 part 2.mp3"
+dest_files=["res://.godot/imported/kaitlin level1 part 2.mp3-16fedb5168bfffbd3c08ec8cbda52f72.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

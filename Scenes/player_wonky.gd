@@ -7,13 +7,26 @@ const JUMP_COOLDOWN = 0.3
 var current_jump_period = 0
 
 var gravity_scale = 1
+var sounds : Array[Node]
+
+var has_played_second_audio = false
 
 func _ready():
 	$AnimatedSprite2D.play("idle")
+	sounds = get_tree().get_nodes_in_group("sound")
+	for i in sounds:
+		if i.name == "FirstSound":
+			i.play()
+			
 	$Camera2D.zoom = Vector2(3, 3) 
 
 func _physics_process(delta: float) -> void:
 	if position.x > 40 or gravity_scale == -1:
+		if not has_played_second_audio:
+			has_played_second_audio = true
+			for i in sounds:
+				if i.name == "SecondSound":
+					i.play()
 		up_direction = Vector2(0,1)
 		gravity_scale = -1
 		rotation_degrees = 180

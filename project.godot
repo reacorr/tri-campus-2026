@@ -26,6 +26,7 @@ enabled=PackedStringArray("res://addons/dialogue_manager/plugin.cfg")
 [global_group]
 
 can_opener=""
+sound=""
 
 [input]
 

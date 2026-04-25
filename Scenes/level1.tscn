@@ -9,6 +9,9 @@
 [ext_resource type="PackedScene" uid="uid://derwm4meii5hj" path="res://Scenes/fish.tscn" id="6_didp7"]
 [ext_resource type="Script" uid="uid://c23s628qj11wm" path="res://Scenes/top_wall.gd" id="8_4iphx"]
 [ext_resource type="Script" uid="uid://choufts7qdpxb" path="res://Scenes/bottom_wall.gd" id="8_jgkgd"]
+[ext_resource type="AudioStream" uid="uid://2dod85a47qnc" path="res://Assets/dragon-studio-keyboard-typing-sound-effect-335503.mp3" id="10_bs12r"]
+[ext_resource type="AudioStream" uid="uid://wiavgwpxxha4" path="res://Assets/a_simple_treat_audio (1).mp3" id="11_rqhku"]
+[ext_resource type="AudioStream" uid="uid://bjfg88opbok02" path="res://Assets/kaitlin level1 part 2.mp3" id="12_cpkqv"]
 
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_4iphx"]
 shader = ExtResource("1_2a60c")
@@ -167,6 +170,17 @@ script = ExtResource("8_4iphx")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="top wall" unique_id=1835276783]
 shape = SubResource("WorldBoundaryShape2D_4iphx")
+
+[node name="TypingSound" type="AudioStreamPlayer2D" parent="." unique_id=1915230910 groups=["sound"]]
+stream = ExtResource("10_bs12r")
+
+[node name="FirstSound" type="AudioStreamPlayer2D" parent="." unique_id=598155656 groups=["sound"]]
+stream = ExtResource("11_rqhku")
+parameters/looping = false
+
+[node name="SecondSound" type="AudioStreamPlayer2D" parent="." unique_id=803145370 groups=["sound"]]
+stream = ExtResource("12_cpkqv")
+volume_db = -29.454
 
 [connection signal="body_entered" from="bottom wall" to="bottom wall" method="_on_body_entered"]
 [connection signal="body_entered" from="top wall" to="top wall" method="_on_body_entered"]
